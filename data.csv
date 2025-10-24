@@ -1,0 +1,1101 @@
+id_cliente,nombre,apellido,edad,email,pais,ciudad,categoria,producto,cantidad,precio_unitario,total_venta,fecha_pedido,estado_pedido,activo
+0068,Matilde,Bernat,77,horaciobernat@example.com,Portug4l,Ourense,Juguetes,,3,565.49€,3253.3038146279664,21/03/2025,Entregado,TRUE
+,An4,VILLAVERDE,78,reinaldotoledo@example.org,,,Juguetes,CABEZA,14,557.6,1763.2616168062823,03/10/24,Entregado,no
+0464,ABEL,Berrocal,treinta,lunajose@example.com,España,Guadalajara,Hogar,###,,1475.2,940.9103048310591,26/11/2022,Cancelado,no
+387,LORENZA,Cobo,treinta,currogalindo@example.org,espana,Huelva,,PRECIOS,2,1255.57,3584.8880616843817,05-02-2024,OK,TRUE
+484,Victor Manuel,MENDEZ,999,morelljose-antonio@example.net,,???,Hogar,IBA,12,1332.55,4969.779103982994,2023-12-06,###,
+,Yaiza,Priego,45 años,,,???,???,,###,288.25,3123.3310888181186,27-12-2024,,no
+659,Adán,AMOR,-5,vicentecasemiro@example.org,espana,???,,###,14,134.24,,09-05-2023,###,sí
+606,Arcelia,Falcó,35,dolmedo@example.com,Portug4l,MÁLAGA,???,PASADO,8,663.33,,2022-11-01,###,0
+,Conrado,Camps,,barredaflorentina@example.com,espana,BADAJOZ,Ropa,LÍNEA,13,550.03,3000€,202X-13-99,Entregado,TRUE
+0807,Reyes,duque,58,acalvet@example.net,ESPAÑA,Málaga,Hogar,,4,391.68,2123.378740037531,2024-11-09,,
+,MAURICIO,Riquelme,-5,emendez@example.net,España,CÁDIZ,Hogar,grupos,18,1425.87,2749.2707363502295,2024-12-08,OK,sí
+,yago,serna,treinta,ana07@example.net,???,ZARAGOZA,???,,NaN,1311.8,dos mil,08/06/2024,Cancelado,0
+,Gabino,GRAU,21,herranzarsenio@example.org,espana,Toledo,,,13,157.22,1785.895911893219,2023/04/02,,TRUE
+797,palmira,ELORZA,,victoriano46@example.org,España,ALBACETE,Electrónica,###,11,124.16EUR,2658.163729607304,2024/03/17,Pendiente,1
+,Bonifacio,alemany,45 años,salcedonazaretexample.com,,ÁLAVA,Electrónica,IMPORTANTE,12,59.9,4191.692034605104,2025-07-06,Entregado,False
+890,Domitila,diego,-5,marcelinoangladaexample.com,Portug4l,???,Alimentos,,15,1200.31,dos mil,,###,0
+,MACARENA,vara,-5,lluchmacarena@example.org,Portug4l,???,,cualquier,10,849.59,103.40496800265959,2023/07/10,Cancelado,False
+185,Adolfo,lucena,79,martiriomendez@example.com,,,Juguetes,meses,18,1087.34None,1881.040630388276,27-08-2024,,True
+341,Amarilis,arranz,,villalbamacarena@example.org,espana,Ourense,Hogar,jorge,11,832.12,4446.811566814456,25/05/23,OK,FALSE
+,Sabas,terrón,-5,telmo22@example.com,España,HUELVA,Hogar,suelo,3,649.68,3000€,2023/04/16,###,False
+0555,sergio,SALINAS,56,xmendez@example.com,ESPAÑA,Lleida,Hogar,###,3,804.8,NaN,2025/09/27,Cancelado,0
+,Carmina,Andres,treinta,ceciliocheca@example.net,Portug4l,???,Juguetes,EXISTE,8,433.27,804.3680815691571,18-08-2023,Entregado,False
+167,domitila,santana,999,guiomarborrell@example.org,espana,,Juguetes,,6,1422.39,1149.807241330769,25/08/2024,Pendiente,True
+,M4ria,Camps,45 años,joan67@example.org,FRANCIA,Huesca,???,,6,708.4,915.6308446433984,04-08-2025,Entregado,0
+,gregorio,AYLLÓN,45 años,vallsvictor@example.net,espana,,Hogar,,NaN,1147.78,3405.1892141931153,2025-09-25,,FALSE
+0820,M4ria,Cazorla,63,paezlucia@example.com,España,,???,,17,960.93,dos mil,19/08/23,###,1
+762,Ju4n,dominguez,45 años,ariadna99example.net,,???,Juguetes,fuerte,2,606.98,2031.3725948795977,10/01/2024,Entregado,FALSE
+,yolanda,calvet,,aura35@example.com,???,,Electrónica,familia,11,1085.66,4760.706376105208,29-02-2024,OK,0
+,Onofre,ACEDO,45 años,lupesalazar@example.net,???,,Ropa,,19,525.4,234.19636910642663,02/06/2024,Pendiente,False
+,gisela,LARREA,treinta,cerezomaite@example.org,espana,Las Palmas,Hogar,,NaN,1283.84,NaN,09/06/24,OK,0
+663,Jose Luis,PLAZA,,francisco-javierbenavent@example.org,FRANCIA,???,,bien,2,752.49,2373.25146643268,26/11/22,Entregado,1
+222,maría,campoy,,lllopis@example.net,ESPAÑA,Cádiz,Ropa,,13,1184.77€,3456.849558663373,04/12/2023,Cancelado,False
+,Raúl,ruano,-5,planasteofilo@example.org,???,,Ropa,quiere,6,593.27,2856.248901413312,ayer,###,no
+385,Jordi,rincón,treinta,alvarezrafaela@example.org,ESPAÑA,LA RIOJA,Hogar,cuanto,3,960.11,1724.85199892765,14/11/2022,,True
+,raquel,zabala,-5,tonovega@example.org,España,ASTURIAS,Ropa,resto,18,1141.62EUR,4259.82160535788,17/07/2025,Entregado,False
+,Ju4n,arco,45 años,julietatejero@example.org,FRANCIA,,Electrónica,TE,17,163.78,138.03975841868987,07/02/23,Cancelado,1
+91,Eutropio,orozco,74,allerjuan-pablo@example.org,España,,Hogar,amor,11,430.42,2474.6229775056777,06/08/25,,TRUE
+679,Adelina,GOMIS,treinta,cisnerosplacido@example.org,espana,,Electrónica,antonio,10,655.61,2236.3643761337185,2024-06-01,,0
+457,EUSEBIA,CAÑETE,treinta,jaureguirita@example.org,,???,Alimentos,###,18,1175.69,3000€,2023/08/17,Entregado,sí
+0368,Dalila,FERNANDEZ,999,elisaalemany@example.net,,Huelva,Juguetes,,4,158.52,3000€,10/08/2023,OK,
+,Rocío,Fabregat,33,jose-miguel12@example.org,espana,HUESCA,Ropa,problemas,5,88.59,4791.609299057923,23/02/24,OK,True
+0282,olga,RAMÍREZ,62,angelica63@example.net,FRANCIA,VALLADOLID,,###,3,942.65,32.80450599621882,2024-05-15,###,False
+,Wálter,Cruz,45 años,msanjuan@example.net,Portug4l,LA RIOJA,Electrónica,asunto,12,1273.88,1480.5394677619488,29/07/25,,no
+413,carlos,Saez,45 años,penalvermaria-belen@example.org,espana,Las Palmas,Hogar,###,4,1192.54,3226.537278418671,16/12/24,Pendiente,False
+528,Hugo,sarabia,,cloe54@example.net,,???,Ropa,,3,115.47,2082.7463176143865,202X-13-99,###,sí
+522,Fulgencio,segovia,999,fabriciomilla@example.com,España,Ciudad,Ropa,SER,8,1011.65,4071.2055707995087,2025/05/09,Pendiente,no
+0772,Tamara,PLANA,-5,xibanez@example.com,Portug4l,Almería,Alimentos,,7,1094.75,4089.5186912508584,10/05/23,Entregado,no
+886,Elisabet,CASTAÑEDA,45 años,rosalina62@example.net,???,,Alimentos,###,19,1400.35usd,1065.4846053478395,06/04/23,,FALSE
+48,Sosimo,,59,clementealma@example.net,,???,,,4,213.97,2468.1968487012473,202X-13-99,Pendiente,1
+369,Ramiro,asenjo,69,cayetano03@example.org,España,CIUDAD,Alimentos,###,12,470.23,745.5712224015858,2025/08/25,Cancelado,FALSE
+692,MATÍAS,BELDA,,nazaret80@example.com,espana,???,Electrónica,sol,11,927.11,4778.78544936369,31/07/23,###,FALSE
+896,LUCHO,Domingo,treinta,ramisadelina@example.net,España,OURENSE,Electrónica,###,16,493.6,971.6547962461141,01-12-2022,Cancelado,FALSE
+867,Rafael,PIQUER,treinta,mperello@example.org,,HUESCA,Hogar,###,10,972.6,656.0840984737997,28/03/2025,,False
+0294,RUY,buendía,treinta,baldomero16@example.org,espana,Guadalajara,Electrónica,,15,394.31,183.09855238430816,2022/10/27,Pendiente,FALSE
+291,Albert,LLUCH,,nazaret20@example.org,,,Juguetes,,3,286.59,NaN,2022/11/09,Entregado,False
+220,Segismundo,OLIVA,,romerocaridad@example.com,ESPAÑA,???,,del,5,88.78,NaN,2025/04/08,,True
+,An4,HERRANZ,20,blascarlos@example.net,ESPAÑA,???,Electrónica,###,20,1105.58,1137.1084143522403,21-11-2023,Pendiente,False
+,Ezequiel,LÓPEZ,-5,molinsgil@example.com,FRANCIA,VIZCAYA,Hogar,hoy,4,492.18,2668.4003739823734,07-07-2023,Pendiente,no
+71,Rico,cabezas,45 años,juliallado@example.com,ESPAÑA,CÓRDOBA,???,###,16,949.45,NaN,mañana,Entregado,no
+0515,,alonso,38,catalansol@example.org,España,???,Juguetes,TUVO,7,1350.31,dos mil,04/03/24,OK,0
+932,FLORINDA,Solís,45 años,anacleto00@example.org,Portug4l,???,Ropa,,6,280.43,dos mil,03/09/2025,OK,TRUE
+,BIBIANA,varela,-5,etorrent@example.org,espana,???,???,ACTUAL,5,107.28,828.9415834553249,21/04/2023,OK,sí
+981,dora,MATEU,treinta,mirtacapdevila@example.net,España,???,,,3,1150.79,2470.35753289468,30/01/23,Entregado,
+0738,amador,morcillo,-5,chicojuan@example.org,ESPAÑA,MURCIA,Juguetes,forma,11,61.12,,23/05/2025,Pendiente,FALSE
+184,M4ria,Prieto,,rafaelaamat@example.org,FRANCIA,???,Electrónica,,7,996.69,4752.038299037157,06-02-2024,###,True
+,ISIDORO,GIMÉNEZ,,alcides70@example.net,espana,Soria,Electrónica,contenido,12,752.5,3394.76848938227,25/04/24,OK,True
+425,Luna,Río,44,cduran@example.org,Portug4l,Cádiz,Ropa,,13,564.59,2686.7726496577548,23-01-2024,OK,0
+0030,GENOVEVA,VICENTE,999,ramirezluis@example.net,,???,Juguetes,suerte,,609.58,1851.4120487985745,2024/03/15,,
+0765,,PEDRO,-5,narciso57@example.net,FRANCIA,,???,historia,10,523.44,4812.525657290178,2025-04-06,OK,0
+800,Eladio,Mayo,50,olivabegonaexample.net,???,,,###,13,1176.07,1126.1668155614607,,###,0
+65,luz,Otero,treinta,sabateradan@example.net,espana,ALBACETE,Electrónica,,4,764.0,2637.3928314325212,17/09/24,Pendiente,1
+826,Adán,quintero,,fteruel@example.com,ESPAÑA,NAVARRA,Alimentos,,12,396.17,1059.227415241686,2025/05/07,OK,False
+,Renata,MORA,31,fromeuexample.org,España,Ceuta,Electrónica,###,10,1116.95,2972.7810512113356,2024-06-03,###,
+742,Anabel,castelló,-5,vhernandez@example.net,espana,Soria,Electrónica,,4,1306.91,553.1921292897634,10/04/2024,,
+708,Ju4n,pombo,999,alexandraramon@example.com,ESPAÑA,Almería,Alimentos,###,14,159.84,1069.6763051743792,04-09-2024,###,False
+284,ESPERANZA,MANZANO,999,remigiocobos@example.org,Portug4l,,Juguetes,LLEGAR,11,348.94,1193.2206235182423,21/09/2024,,no
+852,HERACLIO,LLUCH,45 años,miguel-angeltapia@example.com,ESPAÑA,,???,LLEGA,19,514.0usd,dos mil,29-08-2023,###,True
+875,ÍNGRID,Cerezo,45 años,ialegria@example.net,ESPAÑA,,Ropa,ANTONIO,9,mil,2532.37489245517,2024/04/19,OK,0
+0984,An4,Sanmartín,treinta,jenniferpizarro@example.org,España,???,Hogar,mejor,###,53.49EUR,2379.470927181274,2024-01-20,OK,0
+,EFRAÍN,REAL,-5,jose-angel01@example.net,???,,Juguetes,###,1,235.27,3186.4385467617244,2023/11/17,,sí
+,Ju4n,,79,galvezmaria@example.org,España,???,???,###,4,737.95,dos mil,28/07/2024,Entregado,sí
+0730,An4,ARREGUI,52,barralbalduino@example.com,,,Juguetes,HAYA,11,49.79,3878.7682343107595,2023-09-04,Entregado,FALSE
+906,TELMO,Sabater,-5,lidiacarrion@example.org,Portug4l,???,???,,17,1088.44,1253.02783392171,23/10/25,Entregado,sí
+446,EZEQUIEL,MADRIGAL,-5,juanalberdi@example.org,Portug4l,???,,,1,mil,170.27434531469788,29/09/25,Pendiente,True
+975,M4ria,,74,aurelio45@example.com,España,???,Hogar,HAY,9,642.57€,3000€,14-07-2025,Entregado,True
+240,Vito,ramirez,999,maria-cristina90@example.com,ESPAÑA,GUIPÚZCOA,???,ANTE,6,44.17,3031.966511156745,30/03/25,Pendiente,no
+,David,Barreda,-5,larranagamodesto@example.com,???,???,???,española,19,372.41,2698.4652283648693,2023/06/03,###,True
+,M4ria,LOSA,,baudelio53example.org,???,Badajoz,Alimentos,,3,654.05,4998.535754897129,,,True
+,diana,Ávila,999,chuy30@example.net,FRANCIA,VIZCAYA,Ropa,,9,1491.41,1000.0781711542993,2023-12-21,OK,
+,AINOA,Santamaria,treinta,dcastell@example.net,Portug4l,Palencia,,OTROS,18,1269.27,1730.112197611989,28-12-2024,OK,no
+290,Ju4n,garcia,-5,roberta54@example.net,espana,Valencia,,###,19,1307.34,3806.8206581095737,2025/04/15,###,1
+0953,M4ria,TORRIJOS,40,ignaciabas@example.org,???,OURENSE,???,,15,208.0,4442.447258835767,,###,
+110,amada,miguel,-5,wilfredobermudez@example.com,ESPAÑA,Cáceres,Electrónica,n,15,543.08,3000€,06/05/23,###,
+804,An4,Garzón,45 años,lpulido@example.org,FRANCIA,???,Ropa,este,NaN,1443.97,3133.543767201606,07/03/24,Entregado,False
+741,GLAUCO,Calatayud,-5,,???,???,Electrónica,PERSONAS,17,1386.87,2366.642328782371,2025/01/18,OK,TRUE
+,Adelardo,barco,38,,ESPAÑA,,Alimentos,###,17,621.02,883.5960817638937,02-02-2025,###,no
+566,Marisa,palmer,,lagunaprudencio@example.net,???,Córdoba,Electrónica,MARCHA,19,1131.6,2070.3363410094353,02/04/2023,,no
+290,Ju4n,garcia,-5,roberta54@example.net,espana,Valencia,,###,19,1307.34,3806.8206581095737,2025/04/15,###,1
+112,HAROLDO,VARA,68,rmendez@example.com,ESPAÑA,,Ropa,###,7,689.5,NaN,27/03/24,,FALSE
+0343,Lucio,Olmo,49,juan-bautistacalderon@example.com,???,???,Juguetes,,18,75.34EUR,801.4412708716601,21/05/23,Entregado,False
+,donato,pol,999,epineda@example.com,,???,Electrónica,###,1,937.42,,2024/08/08,Pendiente,FALSE
+246,Trini,bonet,999,vizcainocayetano@example.net,???,CÁCERES,Juguetes,###,,1368.82,758.9477752074538,08/03/2023,OK,True
+0638,Úrsula,BALLESTER,999,marisol46@example.org,???,,Hogar,###,10,331.3,1211.4457635391404,pronto,Cancelado,sí
+626,heraclio,CABELLO,treinta,curroroda@example.com,Portug4l,TOLEDO,???,,13,634.61,2225.025512966118,2024/07/06,Cancelado,FALSE
+,Maribel,jerez,treinta,ana-sofia54@example.net,ESPAÑA,,,,4,281.69,3698.062844526527,20/02/2025,Pendiente,FALSE
+101,amelia,GARMENDIA,treinta,tomasa66@example.com,España,,Juguetes,cultural,7,1207.95,1092.9124432219344,2023/02/12,Cancelado,True
+0317,lidia,pallarès,,gvelasco@example.net,FRANCIA,Lleida,Hogar,VISITA,5,364.36,4222.168759201392,2023-07-22,OK,no
+231,Jonatan,Goicoechea,treinta,jordi77@example.org,ESPAÑA,,Electrónica,###,7,1102.73,872.7834293730497,18/08/23,Entregado,TRUE
+252,Hernán,arenas,-5,rosario52@example.com,FRANCIA,,???,nosotros,11,515.34,155.29573523918847,2024/05/05,Cancelado,0
+963,BRUNO,MAESTRE,999,fpedro@example.net,,La Rioja,Hogar,,15,1197.77,3088.950117698265,21/07/2023,,FALSE
+,Miguel,Ocaña,treinta,amada76@example.org,España,CEUTA,???,nosotros,###,1170.25,2076.381848230914,30/03/23,Cancelado,no
+,DULCE,pulido,treinta,godoybrunilda@example.net,ESPAÑA,MURCIA,Juguetes,COSA,19,1376.08,4743.52180518216,2024/03/06,Pendiente,True
+338,HORACIO,bustos,61,tomas50@example.net,Portug4l,Las Palmas,Electrónica,###,6,985.42,3292.008296917088,15-03-2023,Cancelado,FALSE
+,Cándida,lopez,,judithacevedo@example.com,???,,Juguetes,DOLOR,1,191.52,56.72288071653657,2023/08/27,OK,FALSE
+0748,María ángeles,aznar,999,estefaniaherrera@example.com,FRANCIA,???,???,###,10,1246.27,3732.634865950742,14-10-2024,Entregado,
+383,Amado,BOADA,45 años,ymarmol@example.com,Portug4l,???,Juguetes,región,10,971.22,4214.77097482326,30-12-2023,###,sí
+0520,Maura,Barceló,treinta,jose-luis33@example.com,España,???,???,garcía,10,1413.0,2609.2605364295223,2025/09/07,Entregado,False
+138,Reina,monreal,treinta,llanodionisio@example.org,Portug4l,???,Electrónica,PREGUNTA,3,70.63,2071.1534494699986,26-02-2024,OK,False
+885,Renato,Olivares,999,ana-belen16@example.com,España,,,###,16,986.99,1391.4757668663801,2025/01/11,Cancelado,TRUE
+212,visitación,andrade,28,atiliovicenteexample.net,espana,,Juguetes,propios,11,393.35,4051.9792486428987,12-02-2023,Entregado,FALSE
+379,matías,FÁBREGAS,,encarna82@example.org,Portug4l,Baleares,Alimentos,HABÍA,5,461.83,3297.652158611651,09/02/2024,,1
+557,M4ria,Daza,,,espana,???,Alimentos,TODOS,2,908.91,1370.670223274862,2023-04-01,,sí
+830,CIRO,Alberola,treinta,,España,Segovia,Electrónica,###,13,176.35,3160.581645357339,23/03/23,OK,0
+,ÁGUEDA,GUILLEN,treinta,drequena@example.org,espana,,???,OCTUBRE,10,544.6$,4423.058339799755,29/05/23,Entregado,TRUE
+,MIREIA,cortes,-5,ciro88@example.org,espana,BURGOS,,###,2,306.98,4613.497858758099,21/01/25,###,FALSE
+752,An4,Tomas,999,albina54@example.net,espana,???,,,NaN,861.51,4618.072491048138,15/08/23,,1
+417,ENRIQUE,RAMÓN,999,wsanmiguel@example.net,espana,???,Juguetes,bajo,14,1410.6,3151.5453294370154,12/01/2025,OK,FALSE
+0810,An4,Puig,45 años,severo49@example.org,espana,Zamora,Juguetes,ESOS,13,721.89,2231.419849646783,02-02-2025,Entregado,False
+668,albina,duarte,treinta,alamojorge@example.org,España,Girona,Ropa,dan,7,671.92,1322.4033495382955,mañana,###,1
+907,Andrés,Alarcón,50,buendiamaria-fernanda@example.com,espana,,,###,20,79.74,378.9302120918692,27-02-2025,Cancelado,True
+,Reinaldo,barrera,45 años,mpacheco@example.org,espana,???,Alimentos,CONJUNTO,15,931.02,2428.1985080339623,07-08-2023,###,
+,An4,AYLLÓN,treinta,wbatlle@example.net,espana,Cádiz,Electrónica,###,dos,508.99,1110.6335812370387,18/06/2024,OK,sí
+0902,MARITA,Mariscal,26,oelias@example.com,espana,,Juguetes,ciento,1,348.43,2347.5456749681853,ayer,OK,1
+0633,basilio,CAÑIZARES,,berenguervictor@example.com,ESPAÑA,PONTEVEDRA,Electrónica,VA,9,676.15,NaN,2022/11/11,###,True
+57,ROSALÍA,manzano,999,salomemilioexample.org,Portug4l,???,Hogar,###,7,1133.64,1423.3998857014421,15-02-2024,###,TRUE
+0846,MARCELINO,Egea,999,sabas90@example.net,???,,Juguetes,TOMA,11,504.32,1390.7340918212587,pronto,,FALSE
+602,Ju4n,becerra,,aznarmaximiliano@example.org,???,Córdoba,,###,9,541.09,4828.287083290655,2025-10-09,Cancelado,0
+843,ISIDORA,Salamanca,45 años,xsegura@example.net,FRANCIA,ZAMORA,???,###,20,389.35,2072.9638193793485,01/11/22,OK,
+481,JOEL,BLANCH,,,ESPAÑA,Álava,Ropa,,6,1020.41,4848.012238997314,26-07-2023,Pendiente,0
+971,NEREIDA,Llanos,-5,karteaga@example.com,España,,,,5,1140.05,4864.164227997317,2023/07/11,OK,True
+203,Susana,BARTOLOMÉ,41,samperjavier@example.com,FRANCIA,Madrid,,###,13,922.88,2991.3880934323406,06/03/2025,OK,0
+313,AMALIA,TELLO,999,herminiapallares@example.com,ESPAÑA,???,Electrónica,###,12,620.83$,3243.9332961840673,2024-05-13,Cancelado,False
+279,INÉS,Criado,treinta,ntejero@example.com,,CASTELLÓN,Electrónica,INTERESES,10,1232.01None,2959.3020215567085,2023-03-06,Entregado,0
+0765,,PEDRO,-5,narciso57@example.net,FRANCIA,,???,historia,10,523.44,4812.525657290178,2025-04-06,OK,0
+,Goyo,merino,45 años,ivansamper@example.com,FRANCIA,???,Hogar,###,17,534.13,3749.2230739589113,03/05/25,,sí
+0894,anastasio,JORDÁ,34,armengoltelmo@example.net,???,,Hogar,calle,20,885.69,3531.3791384868505,2023/12/31,###,0
+582,jessica,conde,45 años,juan-antonio00example.com,???,León,Hogar,SOCIEDAD,3,863.02,962.5284093023663,,Cancelado,0
+118,Jose Carlos,Jimenez,treinta,oabella@example.net,FRANCIA,MELILLA,Alimentos,###,8,1197.64,3289.9664766814626,20/06/25,Pendiente,0
+10,anita,Solana,treinta,arenasruth@example.org,Portug4l,LAS PALMAS,Alimentos,###,3,667.48,262.43576432915734,2025-10-22,Entregado,no
+139,Isidora,medina,treinta,ismaelvillarexample.org,ESPAÑA,,???,,13,1052.58,1367.0598004439476,mañana,Pendiente,False
+0739,M4ria,plaza,treinta,barrancoitziar@example.org,???,Cantabria,Electrónica,ésta,15,791.69,2726.445800447228,04/08/2024,Pendiente,False
+,Guiomar,CRIADO,,vivesnelida@example.org,FRANCIA,CEUTA,Juguetes,TRABAJAR,16,48.39,2027.5401789968091,06-05-2023,Pendiente,
+,,Villena,-5,nvalderrama@example.org,Portug4l,Cuenca,???,,14,1189.83,2130.6909858430704,2024-10-14,Pendiente,True
+,evita,Solé,45 años,jose-mari93@example.com,Portug4l,Melilla,,estamos,4,333.27€,1201.4479919417086,2025/02/08,Pendiente,1
+,Selena,SEGOVIA,999,sbenitezexample.com,Portug4l,???,???,,16,763.8,1035.2932106038602,2025-08-30,###,1
+976,PACO,Álvaro,,esther40@example.net,España,,Electrónica,MUCHO,###,1420.02,NaN,2024/02/06,Pendiente,TRUE
+28,Eva María,ORTEGA,,obermejo@example.net,,SANTA CRUZ DE TENERIFE,Juguetes,MEDIDA,9,925.79,2329.720120456194,24/04/23,Cancelado,FALSE
+542,Ámbar,miranda,45 años,belen74example.net,espana,,Electrónica,PRODUCTO,9,914.75,3180.145555560841,2023-10-20,Cancelado,TRUE
+283,Gustavo,almagro,treinta,valverdecurro@example.com,,???,Juguetes,PALABRA,2,85.77,1264.3950807908932,30-12-2022,Entregado,False
+449,PILAR,alegre,45 años,liliaaguirre@example.org,FRANCIA,Huesca,Hogar,###,###,144.35,3760.8803558289023,30/10/23,Pendiente,FALSE
+70,LUIS MIGUEL,Sala,treinta,miguela73@example.com,,Cádiz,Hogar,,dos,588.73,4905.386718532286,2025-03-08,Cancelado,False
+,MARIO,quintanilla,treinta,carnerofernanda@example.net,,Cáceres,Juguetes,cuya,6,414.3,4582.318704523532,31/05/2024,,1
+637,elvira,Recio,45 años,aureliano73@example.com,,ZARAGOZA,Juguetes,,19,1298.19$,406.9959135167001,2025/02/01,Pendiente,
+,Selena,SEGOVIA,999,sbenitezexample.com,Portug4l,???,???,,16,763.8,1035.2932106038602,2025-08-30,###,1
+,Ignacia,,,azenethguerrero@example.net,España,Cantabria,Electrónica,###,3,126.42,4119.567110223828,2022-10-31,Entregado,False
+190,Ju4n,alvarado,999,berta36@example.net,España,,Electrónica,SERÁN,16,1427.55,1180.3189152421417,2024-06-07,Pendiente,FALSE
+,Héctor,Uriarte,-5,castroadela@example.org,,Ourense,???,MAL,19,947.01,3229.346791190432,2023-08-22,Pendiente,
+0931,santiago,Ortiz,-5,uribeperlaexample.com,ESPAÑA,GIRONA,Hogar,importancia,9,999.57,4646.336868258846,2025/07/02,Pendiente,TRUE
+,Sigfrido,LARA,68,apolinar29@example.net,espana,,,MODO,19,95.89,4074.5221890769467,03/01/23,###,False
+697,julio césar,Salcedo,45 años,pedrovalbuena@example.org,España,TERUEL,???,MADRE,16,165.77,2635.176591259984,2024/11/20,Pendiente,False
+713,Victoria,ROMAN,22,buenoloida@example.net,FRANCIA,Guipúzcoa,Electrónica,###,###,611.95,4698.889282199296,13/04/2025,Entregado,FALSE
+762,Ju4n,dominguez,45 años,ariadna99example.net,,???,Juguetes,fuerte,2,606.98,2031.3725948795977,10/01/2024,Entregado,FALSE
+649,An4,sala,77,casemirootero@example.net,espana,GIRONA,Electrónica,ESTAR,8,142.33,414.9820279261654,2023-10-28,,1
+,Miriam,avilés,,vitoexposito@example.org,espana,Ciudad,Ropa,VISTO,17,1480.02None,451.3569104897089,2025/09/23,,sí
+837,Eligia,LLABRÉS,treinta,moratacosme@example.org,Portug4l,,Juguetes,GRACIAS,4,815.01,731.8205992791884,202X-13-99,,sí
+276,,,,diegojordan@example.net,???,Huelva,Hogar,CUATRO,NaN,186.2,1673.8641670522113,2023-12-05,OK,False
+,EUSEBIO,Pou,67,zuritaciriaco@example.org,ESPAÑA,LUGO,Hogar,miedo,18,1142.49,4661.429021672648,2024-03-16,Cancelado,sí
+,SILVIA,Pareja,treinta,canovasjennifer@example.org,España,Almería,Alimentos,papel,7,630.47,4417.001321142285,10/08/25,Cancelado,no
+0199,Eulalia,clemente,56,piedad12@example.com,espana,???,Hogar,especialmente,18,757.48,660.3409154780501,2024-05-25,OK,1
+528,Hugo,sarabia,,cloe54@example.net,,???,Ropa,,3,115.47,2082.7463176143865,202X-13-99,###,sí
+,AARÓN,MACIAS,treinta,mfeliu@example.com,Portug4l,CÓRDOBA,Juguetes,pone,17,607.12,4361.353815762934,12-02-2024,,0
+0618,Rebeca,Boix,999,dballester@example.com,ESPAÑA,Teruel,,QUIEN,19,962.43usd,3450.0537060982865,2023-01-14,Pendiente,FALSE
+0393,CLOE,pou,45 años,ablanch@example.com,ESPAÑA,LA RIOJA,Juguetes,principal,NaN,109.63,716.2447342424828,2025-07-06,Pendiente,
+,,Sedano,treinta,severinomuro@example.org,,León,,hija,10,1330.94,931.2875128749836,2023/05/02,OK,0
+390,Ciro,Alvarado,49,nicodemoalcolea@example.org,,JAÉN,Alimentos,recuerdo,13,1018.46,1666.9122712679348,2025/04/29,OK,0
+509,alondra,PORRAS,47,borjacastell@example.com,ESPAÑA,???,,MÁXIMO,19,1408.56,1576.9924057046583,mañana,Cancelado,TRUE
+0887,Valerio,Baños,treinta,mfranciscoexample.com,,Navarra,Electrónica,###,dos,228.76$,3761.9698477171205,28/09/24,,0
+0234,Judith,Castrillo,treinta,omargilabert@example.com,espana,Jaén,Alimentos,###,19,138.94,1748.0562056641563,19/07/24,OK,True
+0531,Roxana,Manzano,45 años,aramirez@example.net,,GRANADA,Electrónica,###,10,1112.06,NaN,2022/12/03,OK,no
+125,LUZ,Juan,treinta,custodioguardiola@example.com,???,???,Juguetes,MÍ,9,943.58,dos mil,2022/12/09,OK,FALSE
+559,casemiro,Carbajo,45 años,rosamuro@example.net,,ZARAGOZA,,###,2,992.74,NaN,2025/06/08,Entregado,no
+812,Juan pablo,franch,-5,vvilarexample.org,???,,Juguetes,ESPAÑOLA,20,150.56,3000€,2025/05/07,Entregado,1
+488,Samuel,CABO,999,celso41@example.com,Portug4l,PONTEVEDRA,Juguetes,###,NaN,1042.73,1794.2193677068544,03-06-2025,,1
+0392,Santos,Samper,,javiera36@example.com,,,Ropa,,2,783.7,1449.3909712526877,pronto,Cancelado,no
+6,An4,sevilla,,juan-manuelramirez@example.net,España,,Hogar,ALLÍ,4,1306.43,3048.76135507648,30/05/2023,###,
+232,Adelina,ALFARO,44,csevilla@example.net,???,BADAJOZ,,primer,13,85.92,2828.9153410226427,04/08/2025,Pendiente,True
+0563,An4,SEGUÍ,treinta,armando76@example.com,FRANCIA,???,,solo,1,1115.73,2764.766223665803,09/07/2023,,FALSE
+350,brígida,valdés,999,alvarozamorano@example.net,,LUGO,Alimentos,,19,1010.29,1245.6903232267673,16/04/24,Pendiente,FALSE
+0066,ANDRÉS FELIPE,crespo,46,nelidaledesma@example.org,Portug4l,,,MEDIDAS,20,430.97,2674.715636994323,18-08-2023,Pendiente,FALSE
+0628,tatiana,Feijoo,treinta,bertopinol@example.org,Portug4l,León,,TAN,6,413.61,787.7198571695261,14/05/2025,Pendiente,1
+,Nico,MARÍN,treinta,arroyoroman@example.com,Portug4l,,Electrónica,,6,1026.61None,4871.494484373668,2025-08-25,###,no
+409,GRACIANA,valera,-5,larranagaarmida@example.com,espana,VALLADOLID,???,MIEDO,2,1385.12,3639.703360014567,01/11/2023,Entregado,
+699,CORAL,Seguí,45 años,,España,ALICANTE,Electrónica,###,3,427.3,1203.877736002326,10-08-2025,Entregado,
+255,Ju4n,Espada,30,,Portug4l,Sevilla,???,###,5,289.37,2622.903527905717,30/03/2023,Entregado,
+611,An4,Peiró,treinta,koliva@example.org,???,SEGOVIA,Electrónica,###,11,138.21,4745.6591527902465,08-01-2025,,0
+927,fortunata,palacio,45 años,canofidelexample.com,espana,???,Electrónica,,4,1254.36,706.3095520160019,10-04-2025,,TRUE
+508,Loreto,Casanova,999,,ESPAÑA,Segovia,Ropa,,13,62.72,1260.0612488709924,25/08/24,Entregado,False
+,DIANA,sans,24,valeriaperello@example.com,espana,???,Juguetes,###,1,881.33,2210.273222838395,05-09-2024,Entregado,0
+0265,León,Sevilla,,aliagasilvio@example.org,espana,Burgos,Ropa,###,20,1395.81,2126.382176017237,22-12-2022,Cancelado,no
+551,judith,Pla,76,pratsflorentino@example.com,,MELILLA,Ropa,###,7,456.4usd,2134.299486668634,03-05-2023,OK,0
+,danilo,cornejo,999,goyo18@example.net,,,???,silencio,13,330.66,1349.9988231889686,2023/10/27,###,sí
+0877,Crescencia,Jurado,999,,,,???,LE,18,99.01,3248.89502123392,2024-10-05,Entregado,True
+421,Erasmo,alba,999,zagustin@example.com,???,Baleares,Alimentos,###,3,953.84$,833.9144965323085,pronto,###,0
+,yolanda,CARRERAS,,ovidal@example.org,Portug4l,???,Alimentos,SOCIAL,10,5.53,1564.9107001847506,18/06/23,###,False
+573,Marco,Benavent,-5,enoguera@example.net,FRANCIA,Soria,Hogar,###,4,1081.37,2948.7983340082437,23-01-2025,Entregado,TRUE
+,Jeremías,ROIG,treinta,ileanapablo@example.com,Portug4l,OURENSE,Alimentos,aquellos,5,1115.99,NaN,01/01/25,###,False
+,Elisabet,TALAVERA,-5,salamancaalicia@example.org,España,,Ropa,PLAZA,1,1158.43,4596.369294023359,25/04/24,###,sí
+186,ibán,Vives,45 años,mateo75@example.org,España,Teruel,Ropa,ESTAR,14,1254.32,4394.3997862291135,28-07-2023,OK,False
+790,M4ria,GUILLÉN,treinta,florentinabenavente@example.net,Portug4l,,???,sol,10,268.33€,3418.3781681952673,12/02/2024,Cancelado,True
+0213,salvador,pellicer,46,vbernat@example.net,Portug4l,,Juguetes,IMPOSIBLE,11,635.62,4536.29452583199,pronto,Pendiente,FALSE
+94,M4ria,Álamo,-5,bernardita56@example.net,Portug4l,???,???,TEATRO,20,1310.34usd,1815.3064939359763,2024-09-23,Entregado,
+919,Rogelio,Requena,treinta,guiomar00@example.com,FRANCIA,La Rioja,Alimentos,CARNE,20,260.52,321.61434447474795,20/08/23,OK,1
+,CARMELITA,,45 años,teodora95@example.org,,Girona,Electrónica,QUIENES,19,1466.47,851.9288237609337,04/04/2025,Cancelado,no
+,,FIOL,-5,juan-bautistabenet@example.com,???,Burgos,Hogar,pablo,17,8.84,dos mil,30-05-2023,Pendiente,sí
+,Sergio,bernal,-5,cabelloalba@example.net,España,HUESCA,Hogar,###,8,1253.06,2320.389466961952,31-01-2025,###,1
+,SEVERINO,RIVERO,999,caparroslara@example.net,???,,Ropa,,###,118.66,1774.1542518186936,2023/05/11,Pendiente,no
+,ATILIO,carrera,,lledoisabela@example.net,ESPAÑA,Granada,Electrónica,,10,1178.97,2808.1380824270445,2024/06/28,Pendiente,no
+0829,ANÍBAL,robles,45 años,marinabarrio@example.net,espana,GIRONA,Hogar,riesgo,4,1478.07,1965.566883985352,28/05/25,Pendiente,sí
+175,Víctor,PALMER,,,España,Toledo,???,cierta,20,958.12,3276.4339579690777,2025/03/16,Cancelado,True
+189,Lupe,lago,45 años,,Portug4l,Cáceres,Alimentos,PODER,12,321.55,720.8510343966054,03/04/24,Cancelado,no
+,An4,Piñeiro,22,yolandabarbero@example.net,espana,,Hogar,,15,1034.57,2507.3561638184487,2025-02-01,###,True
+,Juan Pablo,BARCO,999,hortensiadelgado@example.net,ESPAÑA,???,Hogar,###,16,1461.52,3667.456780080242,pronto,Pendiente,True
+,An4,sandoval,62,xsaavedra@example.net,Portug4l,???,Juguetes,###,dos,636.63,2914.185854521172,202X-13-99,###,False
+,Celestina,MULET,-5,espanolepifanio@example.net,???,,Ropa,garcía,12,319.86$,3676.2334473638894,2023/09/14,,sí
+496,Sol,Ripoll,treinta,apariciojose-maria@example.com,España,MURCIA,,###,14,1383.95EUR,dos mil,2023/10/01,###,True
+105,Ju4n,Báez,,arjonaromulo@example.net,,???,Electrónica,puerta,14,22.72,4887.6219476802335,,Pendiente,False
+724,Ju4n,ACOSTA,treinta,uhernandez@example.net,España,???,,,1,1389.71,3980.654209590903,2023-09-03,Entregado,
+,Fidel,Santana,49,ztomas@example.net,,Las Palmas,,minutos,NaN,333.24,1382.7938363230924,mañana,Pendiente,sí
+0434,,CASTELLANOS,29,calvetheraclio@example.net,espana,ALICANTE,Hogar,mis,17,685.88,1524.0167551029522,2023/01/02,###,False
+,pacífica,Berenguer,999,rozasbibiana@example.org,???,JAÉN,Ropa,###,dos,445.89,380.26000481563,18-12-2023,Pendiente,False
+211,ISIDORA,alberola,-5,corbachomaria-del-carmen@example.com,???,CÁCERES,Hogar,###,7,223.04,dos mil,01-07-2025,Pendiente,
+,Ju4n,mir,treinta,imata@example.net,espana,,Ropa,resultado,dos,1170.3,1644.0306295013029,02/06/2025,OK,no
+0011,Marianela,BORRÁS,,marcelinosoto@example.org,ESPAÑA,???,Alimentos,###,18,994.5,1096.327483086733,202X-13-99,Entregado,FALSE
+667,CRUZ,roldán,,fvila@example.net,Portug4l,,???,###,###,954.07,1401.7220084152568,27-01-2023,Entregado,False
+756,Lilia,bolaños,,joveemperatriz@example.com,espana,???,???,###,20,210.1€,2465.549583566866,07-07-2025,,True
+,M4ria,Cañellas,45 años,olivadario@example.org,España,???,???,,14,63.18,2744.288909308289,2023/11/20,Cancelado,
+536,Sabas,SEGARRA,45 años,acid@example.com,FRANCIA,???,Alimentos,,20,1004.4,3918.9909312638406,2024-10-02,###,sí
+625,Gracia,Gabaldón,999,lidiavergara@example.org,Portug4l,???,Ropa,###,12,339.64,4815.568045729222,2023/02/17,Pendiente,FALSE
+276,,,,diegojordan@example.net,???,Huelva,Hogar,CUATRO,NaN,186.2,1673.8641670522113,2023-12-05,OK,False
+996,EUFEMIA,Cabeza,,rufino98@example.org,,???,Ropa,###,17,1251.69,2148.7677982512982,16-05-2025,OK,1
+221,Abril,ROBLES,,maximianoescamilla@example.com,,Badajoz,Hogar,FLORES,10,mil,3726.1756476590813,2023-05-12,Cancelado,0
+136,ALONSO,BARROS,70,qrossello@example.org,FRANCIA,,Electrónica,palabra,17,1472.21,NaN,2023/09/10,Cancelado,False
+173,ERASMO,BERMÚDEZ,20,lauracabeza@example.org,ESPAÑA,,Electrónica,LLEGA,11,781.05,2169.9110564734724,04-10-2025,Cancelado,1
+100,Amaya,POL,,ofeliabellido@example.com,espana,???,Ropa,TIEMPOS,5,1209.64,4839.253080847667,07/02/2023,,no
+0238,Ju4n,navas,45 años,,ESPAÑA,,Juguetes,###,1,523.44,1188.6617808789915,09/05/24,Cancelado,True
+717,Ibán,FUENTE,68,mprado@example.com,???,,Alimentos,###,17,1022.07,3178.907343880223,2025/09/02,Pendiente,no
+370,Jesús,folch,treinta,martijonatan@example.org,,JAÉN,???,aquellas,16,1043.7,1662.4157180005554,2025/09/19,###,TRUE
+,,iglesia,45 años,sabinavargas@example.org,???,Segovia,Electrónica,,5,855.78,4796.723843590274,2024-02-15,OK,0
+0565,Roberto,Leiva,,concepcionbautista@example.net,???,???,Electrónica,###,18,185.87,2675.5123505493507,,OK,True
+690,Eva maría,sanjuan,-5,rpujadas@example.com,España,Valladolid,Juguetes,###,17,59.05,2836.08937214821,mañana,,FALSE
+263,,Talavera,45 años,miguelarroyo@example.net,???,,Juguetes,,19,17.14,646.5029283165994,2024/03/09,###,True
+329,M4ria,ANGUITA,45 años,rozasleonardo@example.com,España,PALENCIA,Alimentos,PROYECTOS,11,1317.46,2656.814766454093,2022-12-10,Cancelado,True
+,Remedios,marin,treinta,ssierra@example.org,ESPAÑA,VALENCIA,Electrónica,DA,14,mil,95.36767136406124,2022-11-17,Cancelado,sí
+14,An4,álvaro,34,kcobo@example.com,España,GUIPÚZCOA,Alimentos,,11,309.38,2447.773942225389,2023-10-01,Entregado,1
+,marcial,ADÁN,-5,gomilaeligio@example.org,,???,Ropa,,3,547.24,1205.2542871103626,2025-10-13,Entregado,no
+,An4,Cardona,-5,,Portug4l,,???,,15,705.5€,146.30918233734255,20/05/25,,False
+,Marcelo,villena,999,saezcayetana@example.net,Portug4l,,,,17,829.66,2571.229551131359,05/08/2024,,TRUE
+,Ju4n,Paredes,-5,kcasals@example.net,España,???,Juguetes,###,4,510.25,4255.377482506673,2024/06/21,Cancelado,0
+358,VERÓNICA,cervera,45 años,sarita30@example.net,Portug4l,Cáceres,Alimentos,arte,18,613.58,1176.364874240295,2023/09/26,###,False
+,María Ángeles,calvo,46,qmerino@example.net,,???,Hogar,###,11,mil,2937.6157004034058,02/06/2023,###,TRUE
+977,Ariel,GÁRATE,,acunajuanito@example.net,Portug4l,LEÓN,???,,1,165.07$,NaN,24/11/2022,OK,TRUE
+0408,Lisandro,sainz,-5,martina14@example.com,???,CÁCERES,Juguetes,###,10,223.08,3517.8043795479525,2024/08/29,###,False
+,Cayetana,capdevila,,chavesrosalia@example.org,España,,Juguetes,###,18,1358.29,856.2187877277042,06/06/2025,Cancelado,TRUE
+0808,Nazaret,casanovas,,hector79@example.org,ESPAÑA,Santa Cruz de Tenerife,???,###,13,276.68,4631.873208462791,2023/05/28,###,1
+861,Pepita,Lladó,28,estefania55@example.org,España,CÁCERES,Hogar,MENOS,18,195.55,684.9986977562448,2025-06-28,Cancelado,False
+372,ARIEL,Priego,41,isaacespana@example.com,España,LUGO,Ropa,,9,1079.66,900.9217396972916,pronto,Entregado,True
+,María teresa,TEJEDOR,999,checaduilio@example.com,ESPAÑA,,,ESAS,18,593.69,2906.1145620094135,2024/12/21,,sí
+,An4,Serra,-5,celso05@example.net,,???,Ropa,,6,66.13EUR,2365.5702392607564,2025-02-20,,sí
+0459,ABRAHAM,quirós,-5,,España,,Alimentos,médico,15,624.01,2134.9874867544872,2025/07/11,Entregado,sí
+,FLAVIA,calleja,999,ipolo@example.org,ESPAÑA,Cádiz,Juguetes,,16,1216.35,1475.3298148580802,22-05-2025,,no
+729,Ju4n,Crespi,45 años,tono72@example.net,FRANCIA,Cáceres,Ropa,nos,18,144.84,4142.269437013322,,Pendiente,sí
+328,Gala,TUDELA,999,iroura@example.org,Portug4l,???,,,dos,82.91,1777.9654010663164,04/07/25,OK,True
+123,Antonio,CANO,treinta,chuypriego@example.com,ESPAÑA,Lugo,Juguetes,,3,661.41,1192.3608162797393,29/07/23,OK,FALSE
+679,Adelina,GOMIS,treinta,cisnerosplacido@example.org,espana,,Electrónica,antonio,10,655.61,2236.3643761337185,2024-06-01,,0
+,amílcar,cuadrado,,cespedesmaricruz@example.net,ESPAÑA,CIUDAD,???,,9,344.04,4229.113409117769,2024/12/20,,sí
+,Ignacia,LAMAS,treinta,aureliano94@example.net,ESPAÑA,Jaén,Alimentos,PREMIO,6,1172.21,2481.6135817254603,13/08/24,Entregado,TRUE
+348,yéssica,vaquero,999,arizadora@example.org,espana,???,,,13,1164.22,,12/08/2023,###,
+90,Carmela,VICENTE,-5,rmendez@example.com,ESPAÑA,,,rosa,3,980.19,4253.162176862212,mañana,,sí
+322,An4,,999,gala34@example.net,espana,,Hogar,###,12,1355.22,1189.545654949987,2023-01-31,,TRUE
+,Bibiana,arroyo,18,vvalentin@example.org,espana,MÁLAGA,,AÑOS,8,mil,4247.251873950869,17/06/2025,Cancelado,sí
+103,julián,Ruiz,27,ncrespi@example.org,ESPAÑA,???,Alimentos,SOLUCIÓN,8,572.86,3276.493750943899,2024/02/25,,0
+909,EMA,CAL,-5,felixgarriga@example.net,FRANCIA,???,???,HIJO,1,1040.07,1456.5849369704267,2025-02-09,Cancelado,
+116,Ju4n,,-5,ursularoca@example.org,???,???,Electrónica,interés,,768.46,2880.4246373694264,06-03-2023,,
+986,GERMÁN,GUILLÉN,63,mguzman@example.org,España,???,Ropa,###,1,710.15,290.6281080703715,2024-03-19,,False
+,Felipa,CÁMARA,-5,oriana47@example.com,España,Ávila,Hogar,DEMASIADO,17,505.59,4466.656584513888,16/07/24,Cancelado,FALSE
+315,Ju4n,GALLARDO,80,nadiavallejo@example.org,???,SORIA,Alimentos,,NaN,1207.88,3591.357146818135,07/10/24,Cancelado,TRUE
+,jordán,MORA,999,felix78example.com,espana,Lleida,Hogar,,8,484.44None,957.4485677116221,05/06/24,Pendiente,TRUE
+2,Luis ángel,Pombo,24,sanzadriana@example.com,Portug4l,Albacete,Alimentos,,2,1095.95,1898.8865422696838,27/03/25,Cancelado,no
+753,GONZALO,CABRERO,66,maria-manuela41@example.net,ESPAÑA,ÁVILA,???,,5,364.7,2550.065952962549,2025-04-03,Entregado,sí
+,Ámbar,LASTRA,,,espana,BURGOS,Alimentos,comercio,NaN,328.2,3895.6748267463618,24/10/2023,Pendiente,False
+617,Teodoro,fábregas,999,grasjose-antonio@example.com,ESPAÑA,Pontevedra,Hogar,figura,###,580.43,4120.493181561807,18-04-2025,OK,
+811,Eugenio,Segovia,treinta,martiriojimenez@example.org,ESPAÑA,HUESCA,???,LA,4,352.81,12.117842921821664,17/10/2024,Entregado,TRUE
+0586,,Torrent,999,nilda90@example.org,FRANCIA,Navarra,Ropa,EJEMPLO,16,1112.26,2081.4880582913447,2024-05-24,###,FALSE
+650,Teófilo,belmonte,treinta,torolucia@example.net,España,,Ropa,MUNDO,dos,83.46,221.55021213336,13/11/2023,Pendiente,sí
+80,Ju4n,talavera,-5,colomnoeexample.org,,,Juguetes,LIBRO,13,449.66€,2083.9525136084344,2024/12/17,###,sí
+472,CALISTA,pintor,36,josep63@example.com,,Cantabria,Juguetes,,13,60.33,1693.5754454689513,,Entregado,1
+750,Gertrudis,ballester,999,balduino37@example.org,España,???,Ropa,###,15,1146.87,NaN,13/04/2025,Cancelado,
+0076,José ángel,Cabanillas,999,jose-angelclemente@example.org,Portug4l,Granada,???,,3,827.25,795.9511941069916,07/05/2025,Cancelado,
+855,,valderrama,45 años,nestorsaezexample.org,,PONTEVEDRA,Ropa,REVOLUCIÓN,4,109.27,dos mil,14-12-2023,OK,True
+,LUCIANA,antón,55,lozanojulio@example.com,Portug4l,Ourense,???,,12,403.27,1739.5911118258991,28-07-2023,Entregado,FALSE
+966,marco,,53,ariadna50@example.com,FRANCIA,Burgos,Hogar,eran,20,1270.32,227.62434461158512,24/03/24,Pendiente,1
+331,CALISTO,MORALEDA,,gonzaloezequiel@example.org,España,???,Alimentos,###,4,1269.53,dos mil,2024/03/06,Pendiente,sí
+,Ju4n,Izaguirre,65,goyo44@example.com,espana,???,Alimentos,DUDA,###,496.04,2518.9388473972986,pronto,Entregado,TRUE
+0681,LUCIANO,SAEZ,treinta,blanca09@example.org,Portug4l,???,Electrónica,PESETAS,3,681.11,1732.4689086825224,12-01-2023,,0
+505,Esmeralda,FIOL,35,anajauregui@example.org,espana,BADAJOZ,???,CIENTO,18,320.1,718.3865481539043,19-10-2025,OK,0
+0694,GABRIEL,Hernandez,-5,raimundocarro@example.com,Portug4l,???,Juguetes,,8,247.86,340.939776279632,2024-01-11,,1
+,Arturo,ugarte,treinta,ggras@example.com,ESPAÑA,???,Alimentos,importancia,17,871.84,1620.772363815442,19/07/2024,Pendiente,True
+657,JUANA,torrents,,,Portug4l,VALLADOLID,Electrónica,animales,9,1066.3,1343.7493465976434,31/03/2024,Pendiente,0
+,AURELIANO,Mascaró,-5,rosalinda27example.org,Portug4l,Zaragoza,Ropa,UNO,1,216.45,690.4384964416761,16-07-2024,Cancelado,1
+333,Encarnacion,batalla,45 años,jariza@example.com,,Córdoba,Alimentos,menos,15,490.75,4787.439867907739,11/11/2023,Entregado,TRUE
+0948,M4ria,REGUERA,45 años,antonpili@example.com,España,Salamanca,,,14,140.07,3331.639065959216,pronto,,1
+818,An4,BRIONES,45 años,gmoreno@example.org,???,Lleida,Juguetes,CARÁCTER,12,390.84,662.722599006431,16-12-2022,Cancelado,TRUE
+0451,Íñigo,BARTOLOMÉ,,juan-manuelarnal@example.com,España,???,Ropa,FUERZAS,20,mil,2492.6388929490454,29/04/2023,Cancelado,
+277,Aurora,CARBONELL,,soriavictor@example.org,,JAÉN,Alimentos,###,12,732.32,955.427833186949,ayer,OK,no
+0541,SEVERIANO,Ramirez,-5,gonzalezclimacoexample.com,España,,???,PROGRAMA,1,502.33,4489.7049988020335,28/11/22,OK,FALSE
+0783,juan,CALZADA,999,horaciopinol@example.com,Portug4l,???,Ropa,ACTIVIDADES,10,374.47EUR,1276.9422783871626,21-11-2024,###,False
+,Ju4n,,999,mireiafranciscoexample.com,???,,Alimentos,,7,684.86,3000€,2024-02-03,###,False
+0064,Roberto,Valverde,999,natividad32@example.net,,???,Ropa,entonces,13,967.02,dos mil,22-05-2024,###,FALSE
+0465,anna,CAÑAS,999,amor58@example.com,FRANCIA,Almería,Electrónica,###,4,165.08,472.95793366531484,2022/12/15,Pendiente,1
+957,Ju4n,Osuna,37,fbertran@example.net,,ZAMORA,Ropa,,15,47.1,763.6065474495285,2024/03/24,###,1
+214,jesús,PALACIOS,-5,tudelaalfonso@example.com,,???,Juguetes,E,1,191.93,3721.937970790845,16/04/2025,Pendiente,1
+439,Felisa,Nuñez,56,rreina@example.net,???,Soria,???,investigación,11,1279.82$,2818.627659999039,15/10/2023,Cancelado,FALSE
+,Fabián,Pozo,78,aboix@example.org,ESPAÑA,BADAJOZ,Electrónica,otros,8,343.27,522.5140344643356,2024/08/31,Pendiente,False
+9,Teo,MENDEZ,999,jarroyo@example.net,FRANCIA,???,Ropa,###,7,146.02,2061.4003574881926,2023-07-19,OK,False
+0585,TITO,OLIVÉ,-5,vmugica@example.org,España,CÓRDOBA,Juguetes,club,13,43.01,1050.835900070359,,,no
+0595,JOSE LUIS,Canales,treinta,bpedrero@example.net,FRANCIA,Navarra,???,,17,mil,3178.1876254470644,01/01/2023,OK,sí
+737,Feliciano,Tormo,999,concepcioncampoy@example.org,espana,,Ropa,tú,16,569.02,1460.0978203100776,26/10/22,###,True
+,Ju4n,vilalta,-5,canalsvasco@example.org,España,???,Alimentos,,20,1334.87,1458.0819336401198,30/05/24,OK,FALSE
+0738,amador,morcillo,-5,chicojuan@example.org,ESPAÑA,MURCIA,Juguetes,forma,11,61.12,,23/05/2025,Pendiente,FALSE
+568,dalila,lamas,45 años,elianarozas@example.com,,,Juguetes,###,5,1116.88,,2023/12/07,OK,no
+400,LUCIANO,Barberá,45 años,ablanca@example.org,España,???,Hogar,TARDE,2,1126.12,4914.906155260977,02-08-2023,OK,False
+0456,EDMUNDO,ramírez,29,saludcabezas@example.org,espana,Alicante,Alimentos,###,NaN,1307.58,1304.6416567903057,2024-09-03,,FALSE
+534,Juan,MENDEZ,treinta,comasabel@example.org,espana,???,Electrónica,,5,708.39,3000€,2025-05-22,###,0
+,Guiomar,CRIADO,,vivesnelida@example.org,FRANCIA,CEUTA,Juguetes,TRABAJAR,16,48.39,2027.5401789968091,06-05-2023,Pendiente,
+0656,Manu,Sosa,999,losuna@example.com,???,Girona,Juguetes,MILITARES,dos,1088.59,3477.643699509275,2025-07-08,OK,0
+0199,Eulalia,clemente,56,piedad12@example.com,espana,???,Hogar,especialmente,18,757.48,660.3409154780501,2024-05-25,OK,1
+50,Martirio,Amaya,999,alarcontito@example.net,espana,Cáceres,Electrónica,,5,1181.53,2775.496864421034,01/04/2023,Cancelado,sí
+0174,Maricruz,Diego,treinta,wcerro@example.net,España,???,Alimentos,GRUPO,9,80.27,2022.3521973739971,18-10-2023,,0
+0373,Sebastián,Manuel,-5,leonmodesta@example.com,,VALENCIA,Hogar,###,3,182.15,3000€,31-03-2023,OK,FALSE
+,arcelia,murillo,77,pachecomarcelino@example.net,espana,Huesca,,###,16,1198.16,,,Entregado,
+0858,juan,MOYA,26,jeremiasrivera@example.net,Portug4l,Alicante,Electrónica,,8,1071.97,2162.930925377577,2023-10-28,OK,sí
+962,Ju4n,Ramos,-5,,espana,???,Electrónica,ALGUNA,10,443.24,926.4989587599341,15-05-2024,Entregado,sí
+0093,samanta,GALVÁN,45 años,larjona@example.net,,La Rioja,Alimentos,,2,1003.34,3433.5073632566414,2023/03/12,OK,False
+0547,salud,grau,45 años,,Portug4l,???,,###,8,382.6,3395.9936503451613,25/01/2025,###,False
+470,GASTÓN,CARBAJO,treinta,rosario52@example.org,,,Alimentos,SIEMPRE,4,19.4,1076.7244108932414,2023/03/28,Pendiente,
+72,pedro,carbonell,treinta,,ESPAÑA,,???,habría,11,413.46,2006.1086554758654,06-07-2025,Cancelado,sí
+,Rafa,antúnez,999,victor25@example.com,,,Ropa,especial,15,1440.72,2698.944705347361,21/05/25,###,1
+,DULCE,COBOS,45 años,heribertouribe@example.org,ESPAÑA,PONTEVEDRA,???,hora,3,1015.34,3823.5786210512797,2024-08-02,,FALSE
+0648,felix,Vega,-5,,FRANCIA,???,Alimentos,ME,13,827.44,1983.7331135437796,2022-12-16,OK,TRUE
+0605,,Prada,999,leopoldoaguila@example.org,Portug4l,,Ropa,,13,203.88,3684.048949962256,2025/02/13,###,False
+,LARA,Serrano,999,ndaza@example.org,,,Ropa,paciente,13,496.58,3363.8463202726484,2025/02/28,Pendiente,no
+0102,Imelda,RIVERO,treinta,ainara95@example.com,Portug4l,CÁDIZ,Hogar,,13,702.04,1804.6266437244005,22-07-2024,Entregado,0
+,SIGFRIDO,domingo,,enriqueesteban@example.com,ESPAÑA,MÁLAGA,Ropa,,5,1081.65,2310.05596571267,2025/06/05,OK,True
+0320,An4,Anglada,45 años,mauriciosalom@example.org,ESPAÑA,???,Electrónica,DEL,11,497.28,3744.387403967643,03-03-2025,Pendiente,sí
+0445,Carmina,Donoso,999,juan-franciscoacero@example.net,España,???,Alimentos,grado,19,115.29,160.6267944944236,2022-11-21,Pendiente,False
+867,Rafael,PIQUER,treinta,mperello@example.org,,HUESCA,Hogar,###,10,972.6,656.0840984737997,28/03/2025,,False
+,LUCIANA,Sanz,treinta,naranjoatilio@example.com,,GUIPÚZCOA,Juguetes,A,11,1211.87,4132.160772528436,ayer,Entregado,FALSE
+398,RICARDO,ariza,28,dsevillano@example.org,España,La Rioja,,###,19,1461.35$,837.4598007682731,2025/01/15,###,
+0257,celestina,PRAT,-5,encarnita30@example.org,España,Álava,Hogar,amigo,12,826.3,4021.974163901104,05/03/2023,Entregado,TRUE
+881,An4,Teruel,49,juana99@example.net,???,PONTEVEDRA,???,CONTRA,4,26.17,1777.5615934102436,12/05/24,Pendiente,
+504,Ju4n,rivera,45 años,edu91@example.org,espana,???,,,8,668.1,2761.5151505953836,13/07/2024,###,TRUE
+382,Ju4n,lillo,treinta,pcolomerexample.net,espana,ZARAGOZA,Alimentos,###,16,242.38,1022.8344742756359,31-10-2024,Cancelado,no
+,Perla,sotelo,45 años,gargallocecilio@example.com,???,Cuenca,???,###,15,738.0,3755.425885785228,2024-02-03,Cancelado,True
+303,Pía,Berenguer,-5,sigfridovargas@example.net,ESPAÑA,,Ropa,###,20,787.07,1530.3744534664604,2024-11-12,Pendiente,sí
+0021,REBECA,Morante,67,eleuterio63@example.org,Portug4l,???,,QUIZÁ,13,744.09,37.668642508778476,2025-03-08,,no
+,Severo,Gallo,,ortunonando@example.org,espana,Burgos,Hogar,,###,1383.8,349.0845629087703,2023/02/17,Entregado,
+383,Amado,BOADA,45 años,ymarmol@example.com,Portug4l,???,Juguetes,región,10,971.22,4214.77097482326,30-12-2023,###,sí
+337,,SALA,50,renata55@example.org,España,???,Ropa,ANTES,2,129.52,2940.1698570194276,19-11-2024,###,TRUE
+,felisa,RAMÓN,-5,jfabregas@example.org,FRANCIA,Burgos,Ropa,,10,927.03,820.9131652393089,12/07/24,Cancelado,1
+749,Ju4n,martin,treinta,guadalupe90@example.net,ESPAÑA,Cádiz,Alimentos,llama,10,856.37,4766.90952490171,2024-03-13,Pendiente,no
+841,Xavier,VILAR,66,sanjuanreyes@example.org,España,Valladolid,Hogar,,20,271.11,4905.463842997292,2023/02/01,Pendiente,1
+917,Eugenia,TERUEL,999,eduardoamat@example.com,???,Granada,Electrónica,###,15,234.37,2974.3667048517873,11/10/23,OK,
+438,rafaela,Ferrero,30,lvelazquez@example.net,espana,Soria,Juguetes,CASI,13,154.85,4041.883705994671,13-02-2023,,True
+862,Abel,aznar,45 años,gbueno@example.org,,Madrid,Electrónica,###,12,868.03,3368.9000319048732,2024-12-03,Pendiente,True
+,ÁGUEDA,GUILLEN,treinta,drequena@example.org,espana,,???,OCTUBRE,10,544.6$,4423.058339799755,29/05/23,Entregado,TRUE
+639,Loreto,sierra,45,vpardoexample.com,,???,Electrónica,tarde,12,1048.62,2850.3136319634477,2024/10/21,,FALSE
+764,Martin,Gabaldón,45 años,solanojesusa@example.org,España,,Ropa,###,18,436.76,3000€,2024-10-24,Cancelado,True
+,LUCIANA,antón,55,lozanojulio@example.com,Portug4l,Ourense,???,,12,403.27,1739.5911118258991,28-07-2023,Entregado,FALSE
+403,An4,llopis,45 años,toledofabio@example.com,,???,Hogar,###,1,1479.34,92.98521751574188,2025-01-17,OK,FALSE
+,Blas,Moya,,condeciriaco@example.com,,???,Juguetes,,19,976.36,2265.8795490653038,14/03/2023,Cancelado,1
+,balduino,PLAZA,,solanoeusebioexample.com,,,Hogar,otras,###,1434.49,4293.194809259676,2023/07/28,Entregado,TRUE
+468,Áurea,HERRERO,treinta,kbello@example.net,ESPAÑA,GUIPÚZCOA,Ropa,,4,877.55,3972.5566354923,02-03-2023,,0
+780,Benigno,ponce,treinta,rcardenas@example.net,ESPAÑA,???,Juguetes,,12,845.25,3000€,2024-06-26,Cancelado,sí
+771,An4,POZO,treinta,cparra@example.org,España,BADAJOZ,Alimentos,tras,17,1237.37€,2999.0152203023654,16/06/2024,###,FALSE
+0411,Guadalupe,Nevado,999,alonsogarmendia@example.org,,Segovia,Alimentos,programas,5,567.95,849.4323635896059,pronto,,sí
+941,Lourdes,,54,lupita12@example.com,FRANCIA,NAVARRA,???,,3,812.75,4523.964504335629,2024/02/26,,TRUE
+26,raquel,Criado,66,cecilioayuso@example.net,espana,JAÉN,???,radio,8,193.7,1097.6430591234532,2023/10/25,Pendiente,False
+58,Jennifer,Frutos,treinta,ohiguerasexample.net,???,,Alimentos,,16,mil,3521.3196042794916,2025/07/19,Entregado,1
+79,emilio,blanca,45 años,fcamara@example.net,España,SORIA,Hogar,NATURAL,20,1082.35,2822.453991812166,2024-02-13,Entregado,True
+367,,Castells,999,chitapla@example.org,España,ZAMORA,Electrónica,###,NaN,103.36,1481.6346834685446,2023-06-27,###,1
+0320,An4,Anglada,45 años,mauriciosalom@example.org,ESPAÑA,???,Electrónica,DEL,11,497.28,3744.387403967643,03-03-2025,Pendiente,sí
+,Candelaria,alberdi,-5,robertaarroyoexample.net,España,SEGOVIA,Electrónica,###,20,342.4,2219.1778100564484,24-03-2025,Cancelado,True
+0530,Yésica,acevedo,999,manola53@example.net,España,???,Ropa,eran,8,673.39,,2023-01-13,Entregado,
+969,telmo,Herrera,72,salamancaasuncionexample.org,Portug4l,CÓRDOBA,???,MAYOR,16,306.3,3369.5380654509613,22/10/23,OK,0
+703,Esperanza,Chacón,68,maricela66@example.net,Portug4l,???,Juguetes,CARLOS,19,338.23,4262.301969104746,25/03/23,Cancelado,1
+0817,ramón,TAPIA,999,hiniguez@example.net,???,???,Juguetes,###,11,1184.82,,2023/08/05,,0
+720,carmina,nicolau,-5,elianaarrieta@example.com,,???,Electrónica,mira,4,365.63,3791.107235765591,06/02/23,###,
+,Leoncio,criado,44,vazquezperla@example.com,FRANCIA,,Alimentos,,15,640.67,NaN,2023/10/21,OK,True
+,etelvina,PUERTA,999,ksole@example.org,FRANCIA,Tarragona,Juguetes,GENERAL,13,797.11,762.3844709653602,2024/02/16,,0
+,BALDUINO,serna,45 años,,FRANCIA,NAVARRA,Hogar,USTED,12,362.69$,,2024/07/10,OK,1
+,Ju4n,Rodríguez,treinta,evangelina71@example.com,España,???,Electrónica,cara,dos,1061.58,3470.5826017184913,06-07-2024,OK,sí
+883,An4,Padilla,999,nicolasyago@example.org,FRANCIA,HUELVA,,MEDIOS,12,610.52,3093.4828324212494,11/11/2022,Cancelado,True
+474,ARISTIDES,Adadia,45 años,lucianauria@example.com,España,Cádiz,Alimentos,muestra,10,117.19,4064.302776485583,24/11/2023,Pendiente,0
+0068,Matilde,Bernat,77,horaciobernat@example.com,Portug4l,Ourense,Juguetes,,3,565.49€,3253.3038146279664,21/03/2025,Entregado,TRUE
+0306,rolando,esteban,treinta,candida48example.org,FRANCIA,???,Alimentos,SIN,4,275.37,1079.2272624083791,2023-04-08,Cancelado,False
+945,Macario,córdoba,,esebastianexample.com,Portug4l,SANTA CRUZ DE TENERIFE,Ropa,,###,1118.05,NaN,2023-01-10,OK,FALSE
+543,gabino,hernando,23,alegriaonofre@example.com,España,CÁDIZ,,por,19,941.8$,1095.4540015261514,2023-07-09,OK,no
+0022,Juanita,España,45 años,eliasmanuela@example.net,FRANCIA,,???,###,17,642.98,804.1979586395665,15-11-2023,Cancelado,no
+193,M4ria,domingo,,celestino77@example.com,espana,,Ropa,###,3,598.19,4241.429382118295,11/08/23,OK,sí
+715,HERIBERTO,PORTERO,treinta,wpino@example.com,Portug4l,???,Hogar,,20,1284.93,3245.204696731471,2024-11-04,,no
+473,iker,PACHECO,45 años,florinda45@example.org,España,???,Alimentos,###,4,1265.4,3000€,ayer,Pendiente,False
+651,Antonia,quintanilla,,asdrubalsaenz@example.net,España,???,Hogar,agua,dos,317.21,dos mil,2024/08/10,###,sí
+0792,Guiomar,Andres,treinta,irene86@example.net,Portug4l,,Hogar,,13,463.88,144.94034062469544,30/01/2025,Entregado,sí
+732,Ju4n,alcolea,76,odaliscabrera@example.net,espana,SANTA CRUZ DE TENERIFE,???,,2,474.6,2341.890750981824,ayer,Entregado,TRUE
+0832,juan manuel,carnero,24,marinoalmeida@example.com,España,BURGOS,,texto,13,1374.42EUR,4762.9594156410585,01-11-2022,Entregado,FALSE
+,olimpia,Navarro,-5,nicolaspardo@example.net,???,CIUDAD,Hogar,MAL,3,1092.5,3161.8162073616622,10/07/25,,no
+219,ALICIA,Vélez,45 años,andradedorotea@example.net,Portug4l,,,###,1,232.46,dos mil,11/01/2023,OK,0
+0585,TITO,OLIVÉ,-5,vmugica@example.org,España,CÓRDOBA,Juguetes,club,13,43.01,1050.835900070359,,,no
+242,Saturnino,LLABRÉS,999,gpazos@example.com,,,Ropa,###,5,249.86,4844.3872538575615,08-06-2025,Pendiente,no
+,ZACARÍAS,FARRÉ,45 años,fiolcarina@example.net,???,Ávila,,TÉRMINOS,2,1121.01,4759.590546359439,22-03-2023,Entregado,False
+,Ju4n,cabo,,reynaldo21@example.org,,Valencia,,###,7,1069.35,3926.461098309196,2024-01-30,Pendiente,0
+975,M4ria,,74,aurelio45@example.com,España,???,Hogar,HAY,9,642.57€,3000€,14-07-2025,Entregado,True
+774,Ámbar,BEJARANO,45 años,hugo54@example.net,???,,Juguetes,GARCÍA,11,838.32,2086.254695663318,22/07/25,###,1
+522,Fulgencio,segovia,999,fabriciomilla@example.com,España,Ciudad,Ropa,SER,8,1011.65,4071.2055707995087,2025/05/09,Pendiente,no
+0878,PAULINA,Falcó,treinta,estefania93@example.org,España,???,Electrónica,,19,1039.99,3817.6885048747067,2023-01-12,,sí
+647,Jenaro,Valdés,36,federico22@example.net,España,???,Electrónica,,5,672.79,2226.2549953514576,2024/07/06,,TRUE
+,,RODRÍGUEZ,treinta,vallesblanca@example.net,España,Castellón,Hogar,CONSEJO,12,529.89,746.9722816272196,2025/05/22,Pendiente,sí
+412,An4,goicoechea,,barrosomanuel@example.org,espana,Alicante,Electrónica,TRABAJO,10,1033.54,1883.1044872961231,2024-12-10,,1
+40,Sofía,seguí,-5,,???,???,???,BLANCA,16,520.96,2282.1696381638403,30/06/2023,OK,no
+868,FEBE,LASTRA,-5,juan-carlosdavila@example.net,,,Alimentos,POCOS,17,1275.97,2673.6667041287674,06/05/24,OK,False
+453,celestina,cantero,45 años,octavioolmedo@example.com,???,,Alimentos,propio,17,677.89,222.9511156444431,2025-02-18,OK,no
+74,M4ria,TORRE,21,felicidad60@example.com,,???,Alimentos,HERMANO,5,1273.76,639.8878212682488,2024/10/13,Cancelado,1
+608,claudio,oliva,26,csevilla@example.org,???,???,Hogar,,20,345.6,4882.700132689054,18/04/2024,,TRUE
+326,MAURA,Uría,-5,sroigexample.org,espana,Ciudad,Alimentos,ALGÚN,4,26.1,4642.141511172073,10-03-2025,Entregado,no
+0163,glauco,Iglesias,-5,eustaquio55@example.net,España,???,Ropa,,18,1145.56,1684.8059913935426,pronto,Pendiente,TRUE
+704,An4,Rodríguez,43,guitartagapito@example.org,Portug4l,Alicante,Electrónica,,18,1410.18EUR,3319.9378274043383,07/09/24,Pendiente,
+0572,An4,TOLOSA,71,wpol@example.org,espana,,Electrónica,POSIBILIDADES,19,1143.71,dos mil,2023-03-21,Pendiente,0
+483,anselmo,arnaiz,,tristanbarroso@example.net,España,,,sociales,14,1285.12,NaN,202X-13-99,OK,1
+510,HUMBERTO,Luís,treinta,goyolloret@example.org,España,Álava,Ropa,###,2,832.34,4959.935973977172,2024-07-28,OK,FALSE
+,Epifanio,SOLSONA,,gonzaleznoemi@example.org,FRANCIA,Zamora,Alimentos,ORIGEN,13,209.14,1886.592261636509,2023/08/05,Cancelado,True
+0908,fito,milla,45 años,bartolomepia@example.net,ESPAÑA,Burgos,Juguetes,ve,5,1358.45,1256.3689669918792,07/11/2022,Pendiente,True
+899,BELEN,jerez,treinta,goicoecheasilvestre@example.net,espana,???,Ropa,CALLE,,296.38,2038.8215726426408,2023-04-05,Cancelado,no
+,,Casal,treinta,angel19@example.org,espana,,Electrónica,###,2,824.49,2178.1106446041717,17/02/2025,,
+722,Cleto,Alcaraz,-5,vascogargallo@example.net,ESPAÑA,???,???,COMUNIDAD,16,345.23,dos mil,29/02/2024,Pendiente,1
+,Reinaldo,Segura,45 años,benitoangulo@example.com,???,,Ropa,,16,1438.0,2125.474973250605,2025/07/23,Cancelado,1
+46,Humberto,cerdá,45 años,maximilianoleonexample.com,ESPAÑA,LUGO,Electrónica,,14,267.58,4857.733010244586,2025/03/30,Pendiente,TRUE
+0089,Ju4n,blázquez,999,dinfante@example.net,FRANCIA,ÁLAVA,Ropa,artículo,17,342.38,,2022-12-21,OK,sí
+0556,Casemiro,VALBUENA,999,sigfridotorrijosexample.org,???,León,Juguetes,favor,10,636.68EUR,3715.9977247997936,,Entregado,no
+0612,CÁNDIDA,MALDONADO,,alejandro52@example.org,España,ALBACETE,Alimentos,###,12,1478.53,3761.558780217164,2024-03-30,###,True
+,Ju4n,Anguita,,linaresvirgilio@example.net,ESPAÑA,SANTA CRUZ DE TENERIFE,Electrónica,,10,713.5,4903.641996610076,18/11/2024,###,0
+672,Oriana,Rios,treinta,ritavicente@example.net,???,Santa Cruz de Tenerife,Alimentos,,15,977.0,4183.259116493924,2024/01/03,,
+0077,TECLA,Gil,45 años,,ESPAÑA,???,???,SIQUIERA,3,103.29,2398.538898477117,19-04-2024,###,False
+206,Georgina,ARAUJO,-5,margarita56@example.net,,???,Juguetes,###,11,1442.05,2938.2643205783975,ayer,Cancelado,False
+258,Verónica,CABANILLAS,42,amayadomingo@example.com,España,???,Juguetes,DISTINTOS,19,946.06,1784.5653218707355,18/10/2024,OK,
+,álvaro,GARCIA,999,violetaharo@example.com,Portug4l,???,Juguetes,operación,10,mil,4380.902702504208,11/08/2023,OK,no
+,Fernando,ROSA,45 años,prietoisabel@example.net,espana,,Hogar,origen,1,1300.12,493.52157261057175,pronto,,
+415,RAMÓN,ramón,72,iprieto@example.com,España,Huesca,Hogar,,18,261.55,1249.202053174331,202X-13-99,Cancelado,
+603,FABIO,esteve,-5,carlito24@example.org,???,LA CORUÑA,???,###,11,530.95,4829.8590966729735,2023/05/02,Entregado,False
+791,FRANCISCO,AGUDO,treinta,dsolano@example.com,,,Alimentos,###,3,1216.64,3000€,09/11/23,###,FALSE
+0437,ELIGIO,Ortiz,,rosalesjenny@example.net,espana,???,Ropa,###,16,145.07,4313.137335097727,26-01-2023,OK,sí
+492,Darío,Herranz,-5,quintanaplacido@example.com,???,???,???,humana,1,281.29,862.1697042320654,10/07/25,Pendiente,0
+544,ABEL,CASTRILLO,45 años,nebotcirino@example.org,ESPAÑA,???,Ropa,ESTOY,7,269.78,1330.0802652622472,25/04/23,Cancelado,FALSE
+0394,Ju4n,iriarte,treinta,herminia66@example.org,Portug4l,MELILLA,Hogar,PRESENTA,19,675.17,3908.631737836017,pronto,,1
+0614,ENCARNA,RAMÍREZ,52,,???,,Alimentos,derechos,6,mil,3000€,29/08/25,Cancelado,0
+,Jerónimo,Espejo,52,gaspar40example.org,ESPAÑA,???,,###,8,14.44,2798.863626192448,2024-03-09,OK,
+31,Visitación,BRU,38,tormofabricio@example.com,,GUADALAJARA,Ropa,ANTERIOR,9,1088.25,1422.1635293420256,12/03/2023,Cancelado,no
+,BLAS,carvajal,45 años,xsoriano@example.net,espana,???,,,3,1153.93,4103.121063989824,13/10/24,Entregado,TRUE
+314,Gaspar,Peñalver,45 años,anselmacastello@example.org,Portug4l,,Electrónica,###,11,569.72,4043.549576155167,09/07/2024,Cancelado,0
+,Ruperto,Cortés,-5,rocio64@example.net,FRANCIA,Barcelona,Electrónica,TALES,1,1430.61EUR,575.7200900230736,2024-11-22,###,
+,ignacio,,999,castellcrescencia@example.com,???,Las Palmas,Alimentos,después,###,270.1,4987.991530961158,20/01/24,,
+998,,Uriarte,treinta,baldomeropalmaexample.net,ESPAÑA,Alicante,Alimentos,cuerpo,20,1159.14,3713.59649112971,2025/04/19,###,0
+972,CINTIA,Palma,-5,damiancepeda@example.com,Portug4l,,Alimentos,,14,665.22,3000€,2023-06-02,Pendiente,
+0747,,torrens,999,,ESPAÑA,Álava,Electrónica,llegado,15,1038.21€,4966.020601813973,2023-06-13,Cancelado,TRUE
+71,Rico,cabezas,45 años,juliallado@example.com,ESPAÑA,CÓRDOBA,???,###,16,949.45,NaN,mañana,Entregado,no
+0155,ANACLETO,CARRASCO,999,joaquina21@example.com,espana,,Alimentos,eran,NaN,830.32,4586.637934808407,202X-13-99,###,
+,vanesa,CERDÁ,-5,groca@example.net,???,,Juguetes,SE,,1179.56,1390.6323767613555,2023/05/25,,0
+0760,Andrea,villegas,999,antonio89@example.net,???,???,,CASOS,3,mil,NaN,30/05/24,###,sí
+535,Gonzalo,llabrés,treinta,privero@example.org,ESPAÑA,Cádiz,Ropa,,14,878.78,2022.309111969147,05/08/23,OK,no
+0181,adora,capdevila,45 años,fabiolavazquezexample.net,???,LLEIDA,,###,10,1040.94usd,4783.942830359016,2023/05/14,###,True
+345,OLALLA,Patiño,999,ybelmonte@example.net,Portug4l,???,,piel,12,505.24,2201.1512199676554,2024-09-25,Pendiente,0
+0045,,DIEGO,999,canetejose-luis@example.com,Portug4l,,Electrónica,j,16,1250.09,1158.2907709423773,08/04/2024,OK,no
+0733,juliana,Ballester,treinta,alejogracia@example.net,Portug4l,???,Hogar,aun,5,1197.56,1854.1358195245734,pronto,Pendiente,1
+269,amor,Ordóñez,treinta,aliagaabel@example.net,,???,Alimentos,RAZÓN,8,729.95,1720.8114967533766,mañana,###,sí
+169,Gerónimo,PLA,44,godofredo58@example.org,FRANCIA,Vizcaya,Alimentos,paciente,16,301.98,2620.4990768869775,03-07-2024,Cancelado,sí
+0304,adoración,Barroso,66,portillohector@example.org,España,Las Palmas,???,###,2,298.54None,2350.720884005888,2025-06-23,Entregado,TRUE
+621,Natalia,Pinto,treinta,dulce23@example.org,espana,Alicante,Juguetes,###,8,61.86,dos mil,02/04/25,Cancelado,0
+0789,Ema,ortega,,kbalaguer@example.net,España,TERUEL,Ropa,amigo,2,672.5,4628.397961784039,28/04/2025,Pendiente,no
+353,Leyre,Manzanares,-5,itziarcarranza@example.net,Portug4l,Las Palmas,???,ORGANIZACIÓN,19,635.53,1424.5766763072568,14-09-2025,Entregado,False
+0092,mayte,CORONADO,999,odiez@example.net,ESPAÑA,,Hogar,HUBO,13,1241.35,dos mil,14/03/2023,,FALSE
+745,Maite,Villar,treinta,escuderoclara@example.net,,???,Electrónica,,7,mil,4488.493192413908,21-10-2025,###,
+0336,,sedano,,blaneschuy@example.org,ESPAÑA,VALENCIA,Ropa,,17,644.46,4587.337043769833,25/09/24,,1
+819,Mariano,perales,21,bartolome21@example.net,,???,Ropa,CENTRO,5,444.7,2146.6280964912958,12-03-2025,Cancelado,1
+0140,LUIS,FELIU,treinta,marco69@example.org,Portug4l,,Juguetes,,3,240.63,3487.421136353011,pronto,Pendiente,False
+,alejo,Revilla,,rgoni@example.com,ESPAÑA,???,,si,,1331.46,10.919858871532732,28/11/2024,,
+711,ROQUE,VÁZQUEZ,41,nandres@example.org,Portug4l,,,,1,1471.97,4348.829375697295,13/03/25,###,False
+0982,ESMERALDA,,999,tcarreras@example.net,FRANCIA,,Hogar,COSAS,17,777.64,125.76352756791843,2023/01/16,Entregado,FALSE
+461,,Almansa,treinta,adelardo55@example.com,???,???,Hogar,###,16,1426.07,2325.096168000581,21-11-2022,Entregado,FALSE
+942,,Núñez,,nmarquez@example.org,ESPAÑA,,???,PUDO,4,1264.67$,NaN,08/09/25,OK,False
+511,benjamín,berrocal,treinta,mauricio66@example.org,ESPAÑA,,???,###,NaN,1314.4,3942.9406646477564,17-03-2025,OK,FALSE
+354,Xavier,arévalo,,angelina80@example.com,Portug4l,SALAMANCA,???,REPÚBLICA,15,1143.71,,202X-13-99,OK,1
+0645,,Torrents,treinta,calatayudsusana@example.org,FRANCIA,,Electrónica,###,9,105.05,3852.0289961121207,2023/08/13,Entregado,0
+56,conrado,PAREDES,treinta,guerrasalomon@example.com,FRANCIA,???,Electrónica,PROYECTO,1,142.18,2273.6924954583565,2023/12/02,OK,FALSE
+658,An4,LUCENA,treinta,ryanez@example.net,,Las Palmas,Alimentos,,###,687.1,3296.420701072262,05/07/23,###,sí
+0784,,neira,,mar56@example.net,España,VIZCAYA,Electrónica,,20,705.42,571.4403155374791,2025/03/05,Pendiente,
+0619,JENNY,CORTÉS,45 años,mnietoexample.org,,,Juguetes,,9,616.76usd,4214.744882631065,15-01-2024,Cancelado,True
+600,irene,LLABRÉS,-5,maestresalvador@example.com,España,Álava,Electrónica,###,16,335.98,4986.53966469169,09-11-2024,###,1
+224,casandra,RÍO,45 años,ricardovaldes@example.org,ESPAÑA,???,Ropa,CAMPAÑA,11,1099.94,4573.22526987045,2025-06-25,###,sí
+0301,Cruz,Company,,maximiano78@example.org,,,Electrónica,,3,773.23,481.59817537534826,29/01/24,Cancelado,FALSE
+995,carmina,PINILLA,,alexandra22@example.net,,Salamanca,Ropa,estructura,10,1468.16,4444.449696444567,2023-06-18,Cancelado,
+879,Roxana,oliva,,carrillomar@example.net,espana,Guipúzcoa,Hogar,CENTROS,16,1177.22,4832.137440448236,12/03/2023,Pendiente,sí
+316,Rubén,Madrid,-5,fontnacho@example.org,Portug4l,,Ropa,###,20,775.48,4405.673876500357,23/08/23,Pendiente,0
+37,adán,Gargallo,,nexposito@example.org,ESPAÑA,???,???,escuela,11,382.34,4325.903814418876,2024-05-25,OK,
+454,Juanita,Miranda,,ileanaestrada@example.net,???,???,,principio,15,965.51,438.25450621220494,30-11-2022,,no
+0176,carmelo,lamas,999,vperera@example.com,Portug4l,Navarra,Electrónica,PUEDEN,###,1245.68,2614.7055821546383,2023-06-30,Pendiente,0
+,,huertas,45 años,candela49@example.com,Portug4l,???,,,12,1206.12,4501.263770522729,2025/09/03,###,FALSE
+,CARMELITA,,45 años,teodora95@example.org,,Girona,Electrónica,QUIENES,19,1466.47,851.9288237609337,04/04/2025,Cancelado,no
+,Sancho,SALCEDO,46,jose-antoniomateos@example.net,espana,,Hogar,MITAD,15,1321.87,3000€,2025/09/28,###,True
+,Ju4n,Correa,-5,juan90@example.com,FRANCIA,,Hogar,MERCADO,10,437.55,4927.586628286353,2023-02-06,Pendiente,1
+560,filomena,ELORZA,45 años,,espana,,Hogar,###,1,1128.33,4948.504396686298,15/06/23,Pendiente,1
+0395,Cándido,giner,,vicenta93@example.org,España,???,Juguetes,europea,10,mil,1293.8856935385365,23-03-2023,Cancelado,1
+802,Melisa,mercader,42,blanesmartin@example.com,espana,HUELVA,Juguetes,,16,722.44,879.2351555329079,18/05/2025,Pendiente,
+40,Sofía,seguí,-5,,???,???,???,BLANCA,16,520.96,2282.1696381638403,30/06/2023,OK,no
+0463,CONSTANZA,REGUERA,,anibal67@example.org,espana,???,,VOLVER,11,778.33,3000€,29/07/23,,TRUE
+553,juan bautista,Cánovas,45 años,albertaranda@example.org,ESPAÑA,???,,,12,mil,3800.4578043783035,2023-04-09,Pendiente,True
+,marcelo,NEBOT,,jaennoelia@example.net,???,Granada,Hogar,problema,5,642.64,4719.801298996534,2025-02-21,###,no
+332,Ju4n,Girona,44,evangelinamiro@example.org,espana,???,,debía,1,430.0,,2022-11-19,Cancelado,sí
+,Irene,GINER,-5,alcidescano@example.com,???,,Hogar,HACER,13,551.12,2588.147858794154,31/07/2023,###,1
+323,MÓNICA,Ribes,999,gcanete@example.org,Portug4l,Las Palmas,Alimentos,falta,16,709.28,3589.756229352998,2025-10-05,Pendiente,TRUE
+267,FLAVIA,vega,999,tomasa81@example.com,FRANCIA,,Hogar,noche,18,1168.9,2351.4696366644416,27-10-2024,Cancelado,TRUE
+357,Marisol,pina,34,gibertdorita@example.org,espana,,Juguetes,TELEVISIÓN,###,276.28,502.7336376682438,2024/11/18,Cancelado,1
+0437,ELIGIO,Ortiz,,rosalesjenny@example.net,espana,???,Ropa,###,16,145.07,4313.137335097727,26-01-2023,OK,sí
+660,M4ria,plana,999,ciriacosevillano@example.org,espana,CASTELLÓN,???,NIÑOS,13,127.21,dos mil,23/03/23,Entregado,TRUE
+854,Norberto,BENAVENT,treinta,mamo@example.net,ESPAÑA,,Electrónica,OTROS,12,1243.52$,1572.3869801533842,12-12-2022,Pendiente,TRUE
+160,Sergio,,999,peinadorosaura@example.net,espana,ÁLAVA,Alimentos,###,1,713.78,4006.3153935390264,16/05/24,Cancelado,TRUE
+0589,gaspar,Español,-5,,Portug4l,,???,,1,1175.99,180.77163344178066,10-06-2025,Entregado,
+669,RENATO,QUESADA,-5,linaresmateo@example.net,España,Asturias,Electrónica,,1,458.5,1225.9439751082846,12/04/2025,Pendiente,0
+543,gabino,hernando,23,alegriaonofre@example.com,España,CÁDIZ,,por,19,941.8$,1095.4540015261514,2023-07-09,OK,no
+0570,Epifanio,Sáez,treinta,vtamarit@example.com,ESPAÑA,Guipúzcoa,,ORGANIZACIÓN,15,856.26,3000€,2023/11/01,OK,True
+419,ESTER,Arregui,999,infantefederico@example.net,ESPAÑA,???,Electrónica,,10,829.56,862.0296088367846,27-09-2024,Pendiente,FALSE
+636,MORENO,PLANAS,60,miguel-angelotero@example.net,FRANCIA,Cantabria,Electrónica,OBRA,3,282.43,NaN,05/05/2024,Pendiente,True
+,candelas,SOLA,,abartolome@example.org,Portug4l,???,,PRESIDENTE,6,989.98,3100.111418758254,mañana,OK,TRUE
+0099,Salud,CORTÉS,-5,andresperales@example.net,FRANCIA,,Ropa,,17,335.46,3000€,22-06-2024,###,0
+781,Febe,vázquez,45 años,jovitacastaneda@example.org,???,GIRONA,,###,16,267.45,2220.0625625862635,12/04/2024,###,sí
+654,GIL,Fajardo,-5,francisca05@example.net,Portug4l,???,Hogar,TODA,16,843.44,4288.221554158237,14/08/23,Entregado,True
+850,Fabián,taboada,,toribio19@example.net,España,???,,OCASIONES,15,894.47EUR,2953.5370876164457,2022-11-26,Pendiente,False
+,Sergio,bernal,-5,cabelloalba@example.net,España,HUESCA,Hogar,###,8,1253.06,2320.389466961952,31-01-2025,###,1
+259,,tirado,999,elluch@example.net,,???,Juguetes,DIOS,5,1292.34,1966.463822610168,2025/08/31,Cancelado,0
+796,ELOY,,,cuervoomar@example.net,Portug4l,,???,don,14,776.84,4063.557474065927,20-09-2023,Entregado,sí
+0077,TECLA,Gil,45 años,,ESPAÑA,???,???,SIQUIERA,3,103.29,2398.538898477117,19-04-2024,###,False
+0674,ceferino,murcia,-5,ignaciacueto@example.org,FRANCIA,???,Alimentos,,7,1153.63,,2025/01/17,OK,
+,Lara,Bastida,-5,maura14@example.com,FRANCIA,Almería,Hogar,civil,19,715.87€,1409.0613386598611,2023-08-26,Pendiente,FALSE
+675,Ruth,Gil,999,juanita17@example.com,espana,SEGOVIA,Hogar,,16,565.62,4663.094739580639,2023/04/08,Pendiente,TRUE
+0366,consuelo,navarrete,45,,FRANCIA,,???,,16,361.35,,27/03/2023,Entregado,0
+,felix,BERNAT,-5,shigueras@example.org,???,León,Electrónica,VOY,4,mil,3000€,2024-09-14,Entregado,True
+0243,TRISTÁN,PIQUER,,klobo@example.net,espana,???,Juguetes,esas,13,1081.7,2863.9529110721564,2025-02-22,###,False
+719,FLOR,mesa,,nerea93@example.org,ESPAÑA,BALEARES,Juguetes,MUERTO,5,30.63,1102.1757199809,11/12/23,OK,sí
+0564,Jerónimo,Molina,75,rpazos@example.com,espana,???,Juguetes,ÉSTA,15,1484.62,2506.0725462472624,17/02/23,Cancelado,sí
+,An4,Arco,treinta,llabresamanda@example.org,espana,CANTABRIA,,###,16,1163.47,4189.131321319627,,###,False
+0991,ana sofía,ROMEU,-5,ollerjuan@example.net,España,???,Hogar,él,11,1287.94€,365.6285966300544,2023/04/10,OK,
+,Cayetana,BLÁZQUEZ,72,eufemia25@example.com,FRANCIA,???,Juguetes,características,19,979.5,762.7967727112363,ayer,Cancelado,False
+,yago,serna,treinta,ana07@example.net,???,ZARAGOZA,???,,NaN,1311.8,dos mil,08/06/2024,Cancelado,0
+580,MANU,baños,-5,vcabeza@example.net,,Lleida,Ropa,armas,11,1436.01,3738.8932600176354,2024/04/29,,no
+,daniel,RIBERA,,susanitavalle@example.com,ESPAÑA,HUELVA,Alimentos,ESTADOS,17,79.75,1787.639830783235,07/11/2022,Cancelado,TRUE
+319,trinidad,Casals,,,???,Ceuta,Electrónica,tipos,10,1301.42,1823.536883679357,2024-10-29,,sí
+597,GODOFREDO,Salvà,treinta,lara85@example.com,Portug4l,ZARAGOZA,,###,7,376.62,4745.759928214007,31-03-2025,Entregado,sí
+,An4,BOIX,,graciela61@example.org,???,???,Juguetes,zona,13,1395.14None,1816.6334758306725,202X-13-99,Cancelado,TRUE
+,néstor,ROCAMORA,treinta,aaronvegaexample.net,España,???,Electrónica,BOCA,4,mil,2904.1870068955836,19-03-2023,Cancelado,
+0788,An4,HOZ,49,maximiliano40@example.com,FRANCIA,Toledo,Ropa,###,,1098.97,4334.987135284109,19-04-2025,,0
+0140,LUIS,FELIU,treinta,marco69@example.org,Portug4l,,Juguetes,,3,240.63,3487.421136353011,pronto,Pendiente,False
+344,Vinicio,Nevado,-5,armengollorenza@example.com,???,Tarragona,???,,17,908.41,NaN,2025-05-30,Entregado,False
+,Fortunato,ródenas,-5,friasangeles@example.net,???,ZAMORA,Alimentos,LLEGÓ,13,1050.02$,17.877102146927992,,###,1
+432,OLALLA,Sans,-5,felicidadcomas@example.net,,???,???,LÓPEZ,5,70.5,1270.1022829042179,14/01/23,Cancelado,FALSE
+,amílcar,cuadrado,,cespedesmaricruz@example.net,ESPAÑA,CIUDAD,???,,9,344.04,4229.113409117769,2024/12/20,,sí
+955,Rafael,ELORZA,56,jmoraleda@example.com,FRANCIA,León,Alimentos,MITAD,14,1454.14,3000€,14/11/2024,Entregado,TRUE
+,María Ángeles,calvo,46,qmerino@example.net,,???,Hogar,###,11,mil,2937.6157004034058,02/06/2023,###,TRUE
+,Ignacia,,,azenethguerrero@example.net,España,Cantabria,Electrónica,###,3,126.42,4119.567110223828,2022-10-31,Entregado,False
+142,Isaac,Piquer,26,hortensiabenavides@example.org,???,,Electrónica,camino,2,256.14,1981.0434542273779,,Pendiente,FALSE
+0893,delfina,parejo,,arceliamorell@example.org,ESPAÑA,PALENCIA,Electrónica,,17,933.04,1683.641971368365,2025/07/27,,1
+3,JUAN JOSÉ,Morante,-5,ylarranaga@example.net,Portug4l,,Ropa,,9,1054.22,3000€,06/06/2025,Pendiente,0
+577,teresita,GALÁN,,,España,???,Alimentos,PP,9,34.12,3586.1967634192656,2025/09/18,Entregado,FALSE
+389,,CABAÑAS,treinta,maria-belen61@example.com,FRANCIA,???,Juguetes,n,4,mil,1588.038704542719,01-02-2025,Pendiente,False
+,María Jesús,Cañas,,fsanz@example.net,España,???,Hogar,CASA,19,1245.03,522.2909732591006,10-09-2023,,0
+219,ALICIA,Vélez,45 años,andradedorotea@example.net,Portug4l,,,###,1,232.46,dos mil,11/01/2023,OK,0
+0266,,SÁENZ,-5,sanmartinflorentina@example.com,Portug4l,,Electrónica,octubre,12,174.18,719.0165247293224,2023/05/18,,
+0377,BERNARDA,Valera,45 años,villegasestefania@example.net,FRANCIA,Palencia,???,,4,182.29,1675.4516293947781,2025/06/11,Cancelado,TRUE
+848,Quirino,canals,61,costapascuala@example.net,espana,,???,,15,1024.56$,128.7271073203775,2023/04/24,Pendiente,FALSE
+,REMEDIOS,uría,19,graciano78@example.org,España,,Electrónica,###,8,40.88,,29-10-2023,OK,False
+,MAURICIO,galván,999,valentingaston@example.org,espana,,Hogar,fuentes,3,22.88€,1764.0669347709972,2022/12/14,Pendiente,True
+0245,Luís,estévez,999,rebeca86@example.org,FRANCIA,SALAMANCA,Juguetes,###,1,272.42,1017.6407034986966,2024/11/14,Cancelado,sí
+0671,Miguel,MÍNGUEZ,43,njaraexample.net,espana,,Juguetes,###,8,1124.17,3954.4332935112784,03/02/2025,Pendiente,
+642,Jafet,narváez,999,reymaximo@example.net,Portug4l,???,Juguetes,IZQUIERDA,2,533.29,3533.060291027533,30/09/2023,Pendiente,
+728,Marcia,YUSTE,77,alex48@example.org,???,Segovia,???,BAJA,8,1106.82,2804.7235933081442,01/04/23,OK,sí
+716,Ju4n,crespo,treinta,alma77@example.com,,Tarragona,Ropa,HIJA,3,1027.68,4797.405065685075,05/03/2025,OK,False
+,Ju4n,CORTÉS,45 años,candelas56@example.org,FRANCIA,MÁLAGA,,estado,2,359.47,4164.812745406572,14/04/25,###,no
+,Ainoa,córdoba,28,pia35@example.org,ESPAÑA,Tarragona,Juguetes,###,2,391.07,356.2984218723452,22/02/2023,###,1
+0946,María manuela,,45 años,rosa91@example.net,España,Málaga,Ropa,REUNIÓN,16,464.52,615.1002840274051,2025-01-06,###,True
+0251,,SANMIGUEL,treinta,sdiez@example.org,,,Ropa,participación,15,940.06,3999.8261127649757,29-03-2025,Entregado,FALSE
+414,An4,campoy,45 años,armasemigdioexample.net,Portug4l,Cuenca,Hogar,bien,7,1448.69,2999.522006877715,09/09/24,,FALSE
+546,An4,Hurtado,-5,zariza@example.com,FRANCIA,???,,marzo,4,946.06,NaN,2025/06/27,OK,False
+170,VERA,EXPOSITO,60,,España,???,Ropa,movimiento,3,1086.73,1163.4898295938121,2025/07/06,Cancelado,0
+,,FRUTOS,19,bernarda17@example.org,Portug4l,Sevilla,Juguetes,###,13,666.62$,4303.199906566132,22/08/2023,,1
+834,,riquelme,45 años,reyesileana@example.net,FRANCIA,Badajoz,Alimentos,PSOE,18,307.44,3630.8218564217204,11-09-2023,Pendiente,1
+741,GLAUCO,Calatayud,-5,,???,???,Electrónica,PERSONAS,17,1386.87,2366.642328782371,2025/01/18,OK,TRUE
+0426,olegario,Riera,30,margaritallorens@example.com,espana,,Electrónica,CULTURAL,11,mil,2401.681976310143,2023/08/17,Entregado,1
+,jenny,cornejo,,sangulo@example.net,,Guipúzcoa,Juguetes,###,5,46.82,64.98802354101048,29/05/25,,True
+,EMILIA,roig,-5,jenny27@example.net,FRANCIA,???,Ropa,CUESTIÓN,9,505.06,604.6466261581221,2025-07-03,,
+928,An4,mateu,treinta,rrivero@example.com,España,LEÓN,???,especial,10,1001.8,2979.071919523908,2024-01-05,###,FALSE
+,LEOCADIO,ALCÁNTARA,45 años,rflores@example.net,,???,,,13,1390.15,182.19278460836426,2025-04-06,OK,sí
+859,M4ria,haro,999,zfalcon@example.org,ESPAÑA,Badajoz,Juguetes,ciento,17,657.61,2757.4995412450253,2025/09/03,###,0
+516,Ricardo,Benito,45 años,oscaralbero@example.net,???,???,Juguetes,,18,365.95,4125.3307629584215,28/07/23,###,False
+0822,OBDULIA,LEAL,45 años,davidgomez@example.com,,???,???,personas,12,1460.69,1330.988230708689,2023/10/27,Pendiente,False
+527,DANIEL,URÍA,treinta,aurora77@example.net,ESPAÑA,,Juguetes,CORTE,8,1410.32€,2637.5113585708914,27-11-2022,Entregado,sí
+915,M4ria,AMAYA,999,sabasrivero@example.net,España,Castellón,???,###,17,1373.77,2407.403296085553,26/01/23,Cancelado,1
+795,angelino,vall,,jsoriano@example.com,???,GUIPÚZCOA,Ropa,,4,209.6,23.63280185830232,ayer,Entregado,
+183,águeda,Lumbreras,-5,jacinto29@example.org,Portug4l,VALLADOLID,Electrónica,SUFICIENTE,20,81.03,3312.832152715046,21/06/24,###,FALSE
+171,PÍA,BERENGUER,999,tcerezo@example.org,España,Baleares,???,señora,,mil,2194.1954387418546,2024-04-26,Cancelado,FALSE
+688,MAXIMILIANO,Vélez,,gsilva@example.net,,???,Alimentos,SUPERIOR,14,1439.63,dos mil,2025-07-24,Cancelado,0
+,eva maría,VALBUENA,21,yagoallerexample.com,,???,Hogar,,4,1322.55,2136.4999130932783,202X-13-99,Entregado,0
+188,jacinta,Fábregas,56,rosarioblanca@example.com,ESPAÑA,???,Juguetes,###,1,713.61,NaN,03/03/25,Cancelado,sí
+,Victor,casal,treinta,rcespedes@example.com,???,???,Electrónica,CONGRESO,6,1415.54,4653.790404261246,25/12/24,Cancelado,TRUE
+152,Jovita,AGUIRRE,45,wgamez@example.org,ESPAÑA,???,Ropa,hizo,,959.1,586.3895294717211,25-10-2022,,TRUE
+159,Heriberto,roda,45 años,serafina26@example.net,Portug4l,Málaga,,que,16,mil,2938.5324396279098,11/10/2023,Cancelado,False
+782,BELEN,cabello,999,emma73@example.com,Portug4l,ZAMORA,Electrónica,###,19,117.67,727.9260490082876,2024/12/24,OK,FALSE
+273,Nicolás,martín,999,araujoalbino@example.com,España,Teruel,Electrónica,NADIE,19,1205.78,3000€,30-08-2024,OK,False
+,Natalio,Mir,,rvidal@example.net,espana,???,Electrónica,,NaN,1217.31,4196.92039497014,202X-13-99,Entregado,FALSE
+,Clarisa,gálvez,-5,primitivaguillen@example.org,FRANCIA,???,,,4,1112.01,274.57112961148886,05/11/2022,###,0
+853,,mulet,,pilarmirandaexample.com,Portug4l,,Electrónica,CERCA,17,404.25,4782.519099614336,21/07/24,Cancelado,TRUE
+,,Sedano,treinta,severinomuro@example.org,,León,,hija,10,1330.94,931.2875128749836,2023/05/02,OK,0
+372,ARIEL,Priego,41,isaacespana@example.com,España,LUGO,Ropa,,9,1079.66,900.9217396972916,pronto,Entregado,True
+0223,Amor,gracia,999,csevilla@example.com,España,Guadalajara,Alimentos,CARA,4,193.11,3944.9235106764986,06-01-2024,OK,no
+594,M4ria,PLANAS,treinta,,España,MADRID,Juguetes,hubiera,10,193.82,2770.9597160794983,16/09/25,Pendiente,1
+892,ALEJO,Correa,45 años,rsalcedo@example.com,Portug4l,LA RIOJA,Juguetes,###,###,210.34,1037.384371885891,18/11/24,,True
+,Leire,terrón,45 años,florentinonoguera@example.com,Portug4l,???,Juguetes,,11,733.4,3877.6095685801192,05-10-2024,###,sí
+961,Ju4n,malo,74,fsebastianexample.org,,???,Juguetes,MILITAR,1,1207.38,3552.6266604634757,22-04-2023,Entregado,0
+0519,,niño,28,marcelinotrujillo@example.com,ESPAÑA,,Juguetes,###,6,436.28,3769.8093362118007,2023/03/03,Pendiente,False
+0751,calixto,lamas,45 años,teodosio93@example.net,espana,Jaén,???,,12,1440.23,3000€,09/09/23,###,1
+335,nando,HIGUERAS,,mduran@example.net,Portug4l,,Hogar,###,NaN,1217.44,2135.8253231183276,pronto,,no
+,Aurelia,araujo,-5,tormogeorginaexample.net,espana,???,Hogar,MAYO,NaN,mil,2403.163421653817,26/09/24,Cancelado,FALSE
+,Toni,AZORIN,999,vanesacerezo@example.org,espana,Castellón,Electrónica,valor,20,1401.17,3048.1345886030185,18/10/23,###,FALSE
+,ANTONIA,,,,espana,???,,NADA,20,1381.18,320.78361721201543,08/11/2023,###,FALSE
+0740,AMAYA,santamaría,,paranda@example.net,???,Guadalajara,,pero,20,1143.22,4957.195559164956,202X-13-99,,
+16,BERNARDA,ROMEU,45 años,deliaespada@example.net,,VALENCIA,Ropa,AMIGO,6,1322.72EUR,2064.4487010922526,20/03/2025,Cancelado,sí
+,An4,Casals,999,pacamas@example.org,???,,Juguetes,MUCHOS,10,1466.78,,2025-03-16,,FALSE
+0500,Dionisio,teruel,-5,rosaliacoll@example.org,,Salamanca,Electrónica,,7,505.14,,2022-12-15,Pendiente,0
+538,An4,Ballester,treinta,qmarquez@example.com,???,???,Hogar,###,9,1029.62,1747.4206405005,pronto,,FALSE
+,An4,ARENAS,-5,jvizcaino@example.net,???,SALAMANCA,Hogar,,18,1350.37,NaN,2023-02-03,,
+,juan manuel,GALAN,45 años,gloriamarino@example.org,???,Huesca,???,ha,17,375.72,3451.5982015602576,12/08/2025,Pendiente,0
+655,Perlita,Santiago,treinta,nicolasafabregat@example.com,España,Guadalajara,Alimentos,DIRECCIÓN,14,1114.06,3271.5936039518465,2024-12-18,Entregado,TRUE
+,Pío,LILLO,treinta,cobomaria-jesus@example.com,FRANCIA,BADAJOZ,Electrónica,DAR,11,509.85EUR,3480.131238718466,2025/07/23,Pendiente,
+742,Anabel,castelló,-5,vhernandez@example.net,espana,Soria,Electrónica,,4,1306.91,553.1921292897634,10/04/2024,,
+466,Ofelia,CARDONA,,luis-miguelpalacio@example.net,Portug4l,,,###,6,451.64,3159.7548725247957,2024-08-03,Cancelado,FALSE
+,Rolando,castillo,,mugicaisaias@example.net,España,Pontevedra,Alimentos,decía,2,611.23,2620.3670000826423,20/07/24,Pendiente,no
+,Rafael,CASTILLA,,kllobet@example.com,ESPAÑA,Castellón,Juguetes,ENERGÍA,8,1365.58None,2049.147056389204,2025-02-25,###,
+374,MIRTA,trujillo,treinta,apenas@example.net,ESPAÑA,VALLADOLID,Electrónica,,17,1452.73,416.22443225591934,15/08/24,Entregado,sí
+485,Fortunato,oliveras,36,waparicio@example.net,España,???,,CONSIDERA,5,787.16,821.4080454050863,2024-08-06,Cancelado,True
+80,alexandra,Hidalgo,-5,milagros42@example.com,espana,???,Electrónica,,5,149.73,3080.7334463782036,25/07/2024,Cancelado,FALSE
+964,EVA,ZAMORANO,-5,garagon@example.com,,Málaga,,PARECE,12,1241.61,568.6143174581377,ayer,Entregado,False
+,Belén,Morante,treinta,chus37@example.net,???,Huesca,Ropa,###,8,656.5,962.6631190598517,25-08-2023,Pendiente,0
+688,MAXIMILIANO,Vélez,,gsilva@example.net,,???,Alimentos,SUPERIOR,14,1439.63,dos mil,2025-07-24,Cancelado,0
+592,mohamed,alegre,72,guillermorey@example.net,,???,,económico,6,26.41,1196.7683506593642,2024-06-09,###,0
+0064,Roberto,Valverde,999,natividad32@example.net,,???,Ropa,entonces,13,967.02,dos mil,22-05-2024,###,FALSE
+12,An4,ferrer,treinta,teodoracorrea@example.org,España,Zaragoza,,ESTADO,19,373.09,2101.9323275260035,19/06/23,Cancelado,TRUE
+0497,Samanta,CABAÑAS,treinta,teobaldo58@example.com,espana,,Juguetes,###,8,mil,4045.2743675717784,18/02/25,Entregado,False
+569,Ju4n,requena,999,riusgiselaexample.org,???,???,Juguetes,ACTIVIDADES,5,882.77,1896.1139181881344,06/01/2023,###,0
+824,,Aparicio,treinta,nalcantara@example.org,espana,,,HOSPITAL,1,291.48,3428.564148373027,06-08-2024,Cancelado,True
+696,Benita,FARRÉ,999,blobo@example.com,,CÁCERES,Electrónica,vez,2,204.56,3431.4518966617957,2023/07/21,OK,False
+,HORACIO,CABALLERO,,domitila10@example.org,ESPAÑA,OURENSE,Electrónica,###,19,452.24,2289.6107052122547,24-05-2025,,False
+,cirino,vall,45 años,amadariba@example.com,espana,LUGO,Alimentos,somos,5,1239.94,2270.785354707088,,,1
+0275,Noé,RIUS,,ramiro50@example.net,,,Electrónica,deseo,###,1166.97usd,dos mil,12-10-2023,Cancelado,sí
+,,FONT,-5,alonsogallo@example.net,Portug4l,???,Alimentos,VECES,4,268.41,1744.4170914431897,31/12/2023,,0
+0102,Imelda,RIVERO,treinta,ainara95@example.com,Portug4l,CÁDIZ,Hogar,,13,702.04,1804.6266437244005,22-07-2024,Entregado,0
+,alejo,Revilla,,rgoni@example.com,ESPAÑA,???,,si,,1331.46,10.919858871532732,28/11/2024,,
+,Calista,Suarez,-5,zheras@example.net,España,VALENCIA,Ropa,,6,247.17,2116.400290878927,21-09-2025,Cancelado,sí
+,Rafa,antúnez,999,victor25@example.com,,,Ropa,especial,15,1440.72,2698.944705347361,21/05/25,###,1
+108,Ju4n,bello,treinta,clasa@example.org,FRANCIA,CÁCERES,Hogar,###,18,500.94,dos mil,2024/12/28,Entregado,False
+847,antonio,Román,70,tcabezas@example.org,FRANCIA,La Rioja,Hogar,,11,165.17,3655.793152954475,22/11/23,Entregado,no
+0498,ANDREA,CARMONA,73,primitivovillegas@example.com,ESPAÑA,CÁCERES,,###,7,857.7,3096.2095297856717,04/08/2025,Entregado,0
+0131,Nacho,Santos,,educifuentes@example.net,Portug4l,Murcia,Ropa,###,3,794.79,4670.282764354337,20/12/24,,FALSE
+,VICTOR,Exposito,treinta,xavier29@example.org,Portug4l,,Hogar,,16,1470.47,1924.094206103278,12/12/23,OK,sí
+,lola,CALVO,999,icodina@example.net,???,,Alimentos,MITAD,11,260.23,2676.543995692347,23-05-2025,Entregado,sí
+,AINOA,Santamaria,treinta,dcastell@example.net,Portug4l,Palencia,,OTROS,18,1269.27,1730.112197611989,28-12-2024,OK,no
+0661,yago,LOSADA,,evita19@example.net,FRANCIA,???,Ropa,,4,342.59,3472.774754816438,2025-04-22,###,False
+0061,AITANA,chaparro,45 años,alsinaanibal@example.net,Portug4l,,???,,3,706.04,2961.184586586795,2024-09-30,Cancelado,0
+0217,Andrea,VILAPLANA,45 años,adelaidasoto@example.com,???,CASTELLÓN,Alimentos,,1,1033.22,1505.0564847556625,2022/12/26,###,no
+0641,Severino,Barranco,999,valeriaechevarria@example.net,espana,???,Alimentos,decía,6,230.8,91.78293349255063,2025/04/28,Cancelado,no
+0757,roberta,,treinta,peinadoantonio@example.com,espana,CÓRDOBA,Juguetes,SEÑOR,,1431.52,864.5299632926782,08-08-2023,Entregado,0
+983,Javi,Sola,999,quiquesanchez@example.org,,,Electrónica,QUIÉN,1,182.1,3722.431151537586,2025-01-15,Pendiente,0
+,margarita,osorio,45,ariascleto@example.com,Portug4l,BURGOS,Hogar,,3,495.24,3591.137927445167,09-03-2024,Cancelado,0
+930,M4ria,DOMÉNECH,-5,gfernandez@example.com,Portug4l,???,Hogar,bien,16,1371.4,2658.7892754062964,2023-10-01,Entregado,False
+,MELISA,Canales,50,dmorell@example.org,FRANCIA,BURGOS,Electrónica,###,2,mil,4427.167325343967,mañana,Pendiente,sí
+154,,bernat,treinta,arellanoencarna@example.org,Portug4l,,Electrónica,###,2,755.64,3390.899079024391,2025-05-13,,sí
+776,Héctor,DAZA,77,,España,Cádiz,Ropa,,8,881.57,3000€,2024-10-03,Cancelado,FALSE
+482,Tere,CAMPOS,treinta,pontmacaria@example.org,???,Navarra,Electrónica,,11,681.66,1294.124166297976,2023/07/06,,True
+365,An4,SOLÍS,treinta,,España,,Juguetes,###,13,295.94None,4951.420577316332,09-04-2024,Entregado,no
+507,An4,SERRANO,45 años,godofredo15@example.net,espana,Guipúzcoa,Alimentos,###,2,1212.06,4663.038752995937,26/11/24,,1
+,M4ria,Aliaga,,tchamorro@example.net,ESPAÑA,GIRONA,Juguetes,realidad,8,631.53,52.272242269471214,09-03-2024,Cancelado,FALSE
+,An4,Bejarano,77,cerdajimena@example.org,FRANCIA,???,Hogar,sentido,13,393.89,4302.732642054503,2023-10-16,###,sí
+,NÉSTOR,ROS,45 años,leire11@example.com,España,MÁLAGA,Ropa,,7,49.1,3000€,19-07-2025,Pendiente,False
+0914,Lucho,Pujadas,45 años,azahara67@example.org,,La Coruña,,,14,817.44,1496.7917227686282,202X-13-99,Entregado,
+,Maricruz,BOADA,45 años,aalfonso@example.org,FRANCIA,,Alimentos,,13,730.83None,2866.2752487708067,2023/11/11,###,TRUE
+,Juan Pablo,BARCO,999,hortensiadelgado@example.net,ESPAÑA,???,Hogar,###,16,1461.52,3667.456780080242,pronto,Pendiente,True
+0312,Gloria,Palomo,999,lorenzovilanova@example.net,FRANCIA,???,Juguetes,ECONÓMICA,13,398.77,3385.674040841245,2025/09/21,Cancelado,True
+,adalberto,aragonés,-5,mariaugarte@example.net,FRANCIA,???,Hogar,FUERA,1,568.03,1284.7271593652297,mañana,OK,TRUE
+,MIGUEL ÁNGEL,vall,-5,fpalacios@example.com,???,MÁLAGA,Hogar,condiciones,13,1365.7,3273.0590506947783,12-04-2023,Pendiente,no
+934,custodia,Elías,56,jestevez@example.org,España,HUELVA,Juguetes,PEQUEÑO,3,1396.12usd,3896.2166872178136,03-03-2023,,sí
+412,An4,goicoechea,,barrosomanuel@example.org,espana,Alicante,Electrónica,TRABAJO,10,1033.54,1883.1044872961231,2024-12-10,,1
+,Marcos,medina,45 años,ameliatormo@example.net,espana,???,Juguetes,###,19,148.45,dos mil,25/01/2025,###,False
+0098,Rosendo,CARREÑO,66,cidbaudelio@example.com,España,???,Hogar,volver,3,155.84None,4362.3399647540955,2025-04-24,,0
+,ADELIA,,61,pastoramolinerexample.net,espana,???,Hogar,,20,936.73,2604.5450754477442,05-06-2025,Pendiente,TRUE
+227,Ju4n,Diego,49,orianaroura@example.com,Portug4l,Pontevedra,Alimentos,###,2,1236.35,dos mil,2024-04-09,Pendiente,
+0187,Vilma,Valencia,-5,oserrano@example.com,FRANCIA,Valencia,Hogar,TAN,14,585.11,94.28593183766496,08/06/25,Entregado,False
+0880,Isaura,llobet,treinta,nazariorivera@example.org,España,,Alimentos,###,8,1173.88,2139.8391770174126,2025-07-15,,1
+676,Vera,iriarte,-5,,Portug4l,???,Hogar,,14,302.79usd,2452.9023803055743,24-05-2025,,FALSE
+,M4ria,SOLÉ,45 años,tomas34example.net,España,Álava,Hogar,ELLO,17,1075.07,3567.07279404121,03-02-2025,###,True
+211,ISIDORA,alberola,-5,corbachomaria-del-carmen@example.com,???,CÁCERES,Hogar,###,7,223.04,dos mil,01-07-2025,Pendiente,
+55,hermenegildo,larrañaga,32,luchoibarra@example.com,ESPAÑA,,Electrónica,,14,1268.51,3071.7306698719694,2024-05-11,###,TRUE
+0149,griselda,Alcázar,-5,ysoria@example.org,Portug4l,Alicante,Alimentos,NUEVA,3,528.97,250.2558140890755,19-05-2025,Pendiente,1
+768,,,treinta,cabreranarcisa@example.net,???,,???,,6,1401.68,988.575162666792,02/10/24,Cancelado,sí
+,Jerónimo,Espejo,52,gaspar40example.org,ESPAÑA,???,,###,8,14.44,2798.863626192448,2024-03-09,OK,
+0292,Luis Miguel,GIL,999,gtomas@example.net,España,,Juguetes,VOLUNTAD,14,668.57,324.1180478778682,04/04/2024,###,FALSE
+693,Ju4n,SABATER,treinta,lucaspedrosa@example.net,???,León,Juguetes,###,17,454.35,265.91998615101875,2023/12/15,Entregado,sí
+705,ELOÍSA,REINA,999,jenarococa@example.org,espana,Toledo,,###,,1420.13$,3657.7727252869613,2024/07/14,OK,TRUE
+,MAURICIO,Riquelme,-5,emendez@example.net,España,CÁDIZ,Hogar,grupos,18,1425.87,2749.2707363502295,2024-12-08,OK,sí
+0347,An4,Carbó,treinta,bravonereida@example.net,Portug4l,Baleares,Juguetes,empresa,5,1354.25None,2102.3334357589038,15/09/25,Cancelado,FALSE
+576,LOLA,Galindo,-5,ruth79@example.net,FRANCIA,???,,###,9,346.94,4173.850779869068,2024/08/04,Cancelado,FALSE
+558,Yéssica,echeverría,999,amorlarrea@example.org,ESPAÑA,GIRONA,Electrónica,,20,1241.33,1650.4725553235041,09/09/24,Entregado,FALSE
+0634,An4,BARRIO,42,xavierdomingo@example.net,,,,###,17,1281.17,1717.2221510885447,2025/01/24,###,no
+702,Claudio,mármol,999,encarnacion23@example.org,???,,Hogar,###,19,920.63,4749.586531661768,16-03-2025,OK,
+0863,edelmira,roda,999,higuerasjose-carlos@example.org,Portug4l,???,Alimentos,IMAGEN,4,369.33,3000€,29-08-2023,Cancelado,True
+0401,lucila,Roca,treinta,roquegarriga@example.com,Portug4l,???,,quiere,###,1128.94None,218.87812840372914,2024-03-01,,
+685,An4,Quintana,treinta,heliodoropulido@example.org,???,LAS PALMAS,Ropa,,9,696.3,3570.014159370898,19/04/23,Entregado,False
+,Ale,lucas,48,bangulo@example.com,ESPAÑA,???,Electrónica,SEGUIR,5,962.12,NaN,pronto,,0
+268,Luís,atienza,-5,maite71@example.net,España,???,Hogar,PARTIR,10,1214.3,421.72573240726,2025/05/21,Cancelado,sí
+766,CALISTO,corbacho,45 años,graciananoguera@example.org,???,MURCIA,Electrónica,###,3,1445.47usd,2665.6645656185683,10/07/2023,###,1
+0168,maría teresa,Bayona,45 años,adora17@example.net,FRANCIA,Burgos,Hogar,presidente,1,77.11,626.7393643478981,14/01/2024,Pendiente,True
+0731,Óscar,BENAVENTE,45 años,marisa60@example.com,,,Electrónica,busca,12,472.7,2525.060260233127,2024/08/27,Cancelado,sí
+0646,Dora,grau,-5,pazoscruz@example.com,Portug4l,,Hogar,EXPERIENCIA,7,1436.8,dos mil,14/12/2024,###,
+0287,Pascual,casals,75,jaumemarcio@example.org,Portug4l,Ávila,Electrónica,###,17,55.26,3992.1073972158206,08-01-2025,,no
+0027,Susanita,BERMEJO,,juan-joseaguilera@example.com,,SEVILLA,Electrónica,SEA,10,1276.19,dos mil,28-05-2025,OK,FALSE
+0912,Ligia,PÉREZ,-5,muletdani@example.net,???,???,Ropa,###,5,mil,1490.3282870632459,16/03/2025,Entregado,1
+629,MARISELA,Maestre,45 años,melendezazahara@example.com,FRANCIA,Albacete,,tienen,3,37.09,1664.2280905282391,pronto,Pendiente,sí
+,Brígida,BENITEZ,,oisern@example.com,???,,Ropa,tengo,###,365.73,3510.9792411073267,2024-07-12,OK,False
+715,HERIBERTO,PORTERO,treinta,wpino@example.com,Portug4l,???,Hogar,,20,1284.93,3245.204696731471,2024-11-04,,no
+990,Buenaventura,Oliver,77,,espana,ZAMORA,Alimentos,adelante,17,1151.43,4244.18776815599,2024-11-25,###,
+153,MAITE,CAÑELLAS,,lbenet@example.org,Portug4l,,Ropa,,5,1129.59,,18-09-2025,###,no
+677,MARCELA,Duque,45 años,heliodoro26example.org,FRANCIA,,Ropa,aquí,14,311.31,59.181930169804644,20/10/25,OK,TRUE
+17,Jose Luis,Bárcena,-5,alvaroreina@example.org,???,MURCIA,Ropa,saber,13,495.75,1402.8337136821383,23-02-2024,OK,
+34,LUCAS,Campo,treinta,dlloret@example.org,España,???,Juguetes,###,8,435.72,365.18700316586154,2023/03/14,OK,no
+,Moreno,,,portafernanda@example.net,,BADAJOZ,Juguetes,rosa,19,501.33,507.56137173247225,2023-02-02,OK,sí
+1000,María luisa,VALLS,treinta,judithjove@example.net,espana,Pontevedra,,SIGLO,5,725.81,NaN,06-05-2024,,False
+,Rolando,ALCOLEA,59,marcoparedes@example.org,???,,???,###,16,1309.21€,3425.1538762855243,28/11/2023,OK,False
+787,Alondra,Vélez,54,sarmientoevaristo@example.org,España,ÁVILA,,DISTINTAS,19,1125.17,3000€,19/05/25,Pendiente,True
+0146,,JIMÉNEZ,treinta,vayalaexample.net,España,???,Electrónica,,7,1210.64,4014.097978494894,2023-03-15,Entregado,sí
+0949,,CALVO,-5,juliegibert@example.com,espana,???,,torno,17,1366.97,150.58344861678003,01/10/24,,1
+0788,An4,HOZ,49,maximiliano40@example.com,FRANCIA,Toledo,Ropa,###,,1098.97,4334.987135284109,19-04-2025,,0
+,MARÍA FERNANDA,Amador,999,andrespol@example.org,ESPAÑA,,Ropa,###,18,1470.37,4854.73372647074,pronto,###,False
+,Emilio,alvarado,-5,melchorsierra@example.net,España,,???,###,12,831.79,2933.5168548431457,11/11/23,Cancelado,no
+,An4,Arco,treinta,llabresamanda@example.org,espana,CANTABRIA,,###,16,1163.47,4189.131321319627,,###,False
+442,Godofredo,ANDRES,22,emiliodiaz@example.org,???,SEGOVIA,???,TAN,13,672.81,4075.102308510952,13-07-2023,OK,TRUE
+0880,Isaura,llobet,treinta,nazariorivera@example.org,España,,Alimentos,###,8,1173.88,2139.8391770174126,2025-07-15,,1
+,M4ria,GINER,32,gdiez@example.com,???,,Juguetes,,###,322.88,3217.830832300117,01/08/2024,Pendiente,
+494,Cayetano,LASTRA,45 años,qmena@example.com,???,MELILLA,Alimentos,###,6,985.6,1703.0624732584793,22/04/2025,Cancelado,TRUE
+235,chuy,GONZALO,treinta,salcedorosenda@example.net,espana,,Ropa,septiembre,2,368.36,,ayer,Cancelado,0
+,Rolando,castillo,,mugicaisaias@example.net,España,Pontevedra,Alimentos,decía,2,611.23,2620.3670000826423,20/07/24,Pendiente,no
+758,Ruy,Escalona,28,riusmoreno@example.org,Portug4l,Melilla,Ropa,###,17,1469.42,2735.10280975285,13-01-2024,Entregado,no
+201,Remedios,cerdán,treinta,manuelavalles@example.net,Portug4l,,Alimentos,###,20,416.96,2072.0085098967224,15-06-2025,Pendiente,FALSE
+0359,abraham,BARCELÓ,treinta,diezmaximiano@example.org,ESPAÑA,CÓRDOBA,???,REPÚBLICA,14,1442.22,NaN,11/10/23,Cancelado,sí
+,Ju4n,Rodríguez,treinta,evangelina71@example.com,España,???,Electrónica,cara,dos,1061.58,3470.5826017184913,06-07-2024,OK,sí
+237,Carmelo,vargas,-5,nazaretaguilar@example.org,???,Huesca,Electrónica,,13,350.6,507.02252209426143,10/05/23,###,False
+552,Lilia,URIBE,47,amarilissalva@example.org,ESPAÑA,Lugo,,###,1,245.52,3434.630260608445,,,True
+,Edu,Pizarro,-5,cosme80@example.org,???,La Coruña,,OBSTANTE,11,239.31,3680.253507711679,2024-03-17,OK,FALSE
+526,Loida,Ponce,45 años,iperea@example.org,FRANCIA,,Ropa,premio,1,1204.61EUR,3836.5418324798684,2024-01-28,###,no
+209,,LUMBRERAS,-5,gomezirma@example.com,Portug4l,GIRONA,???,ENTRE,NaN,720.09,1974.6474450334656,12/02/2025,,False
+0115,ELOY,Jiménez,,edgardo66@example.com,FRANCIA,???,Hogar,###,14,817.75,4478.552561650887,2023-05-04,Entregado,no
+0721,,Mayoral,,olga75@example.net,FRANCIA,,Electrónica,###,4,1100.27,3483.174404240549,25/09/2023,OK,1
+0904,CIRINO,Manso,47,pbertranexample.org,???,Las Palmas,Electrónica,###,6,994.57,,,Cancelado,
+128,Manu,ARREGUI,999,febe90@example.org,España,Castellón,Electrónica,EQUIPO,5,892.55,50.232219405692184,2024-05-04,,sí
+727,ONOFRE,Lobo,treinta,glopez@example.org,ESPAÑA,,Juguetes,TEMAS,20,801.61,2130.182723544193,08-04-2023,Cancelado,FALSE
+59,Felisa,Ibañez,,xlago@example.com,,???,Alimentos,tanto,11,261.95,3451.1541049901475,08-03-2025,Entregado,no
+632,Ignacio,Ballesteros,,piedad11@example.org,espana,La Rioja,???,OTRA,11,442.06,1780.0121315422252,19-06-2023,Entregado,1
+,ESTEBAN,PASTOR,-5,encarnacionharo@example.net,???,Álava,Hogar,MIRADA,NaN,207.8,154.45131500772658,08/09/2025,Entregado,no
+0714,Ju4n,Bayón,999,,,ÁLAVA,Ropa,CONTRARIO,1,1023.71,3651.957857337213,13-12-2024,###,no
+,CEFERINO,julián,45 años,vianajose-luis@example.com,ESPAÑA,???,Electrónica,,17,1386.21,1283.8692741953219,03-08-2024,###,0
+0280,BENITO,puerta,999,dafnemillan@example.org,FRANCIA,VIZCAYA,Alimentos,TOTAL,19,264.3EUR,NaN,2024/04/26,###,sí
+364,Encarna,chamorro,-5,gsalamanca@example.com,espana,Ávila,,,15,7.92,3253.6499349683177,2025/01/20,,1
+506,Manu,BARBERÁ,70,leandra26@example.org,España,,???,###,13,580.07$,3303.0292180263546,2025/06/12,Entregado,
+,Valentín,Álvarez,treinta,zfiol@example.com,Portug4l,Murcia,Hogar,###,6,1219.07,878.700556865304,22/06/2024,Entregado,TRUE
+53,Jose miguel,solís,45,wlopez@example.org,???,Jaén,???,RESULTADO,8,623.65,3650.7664130961766,2025/08/26,OK,TRUE
+226,chuy,manzano,treinta,,espana,Burgos,Ropa,sea,4,52.57,2454.6490931797666,12/12/24,Cancelado,True
+734,Reyna,López,45 años,dbarrios@example.com,Portug4l,,???,demás,17,281.23EUR,4641.411612561555,2023/09/10,###,False
+0256,Isabel,medina,37,sanchopriego@example.org,,Jaén,Alimentos,###,4,783.26,2892.0235737032003,25/05/2025,Cancelado,no
+0261,Felicidad,Paniagua,,fbusquets@example.org,FRANCIA,,Hogar,ASPECTO,3,1110.35,580.4710737980457,2023/07/26,###,False
+,conrado,Sevillano,45 años,cecilioportero@example.net,???,Guadalajara,Electrónica,###,13,195.29None,839.3228982751397,2023-06-21,Entregado,1
+637,elvira,Recio,45 años,aureliano73@example.com,,ZARAGOZA,Juguetes,,19,1298.19$,406.9959135167001,2025/02/01,Pendiente,
+,Tadeo,Falcón,68,flor12@example.org,FRANCIA,Jaén,???,PUES,7,689.04,2643.2979479426353,21/08/25,,1
+471,geraldo,juan,45 años,jordi12@example.com,???,Ciudad,Hogar,###,14,480.09,4015.5987086499626,2024/11/23,,False
+,Liliana,LOSA,-5,vrico@example.com,espana,???,???,INDUSTRIA,9,1089.35,4847.416355525076,2023-07-10,Pendiente,sí
+947,An4,Nicolás,-5,dbarrera@example.com,espana,???,Ropa,###,###,1399.34,1036.1514741315102,09/08/2023,,False
+0746,,bayón,999,mireia85@example.net,espana,CASTELLÓN,Hogar,,2,178.16,3971.118735773647,16/11/2023,Cancelado,TRUE
+523,Ágata,VÉLEZ,29,ematorrents@example.org,Portug4l,,Hogar,###,8,958.38,908.5210294326346,26/09/2024,Cancelado,0
+0709,,ABELLA,75,alcidescabrera@example.net,España,???,Ropa,voy,1,1481.56,2083.5130748239603,2025/09/04,,False
+0514,CHE,BELMONTE,80,pcruz@example.org,,NAVARRA,Juguetes,###,12,842.88EUR,3030.0407320219697,27-04-2023,Pendiente,sí
+0082,Herminia,REVILLA,19,campoyguiomar@example.org,Portug4l,???,Ropa,PROGRAMA,2,80.56,3274.757584079189,02/04/25,Entregado,False
+700,Segismundo,CABO,22,remigio92@example.org,España,,Juguetes,RESULTADO,15,989.2,1624.6621188787005,2023/10/16,OK,1
+895,Ju4n,GÁMEZ,999,eutimiomolina@example.net,,GUIPÚZCOA,Ropa,ASPECTO,###,753.25,3620.4947523515257,16/04/23,OK,
+,diego,SALES,-5,elodia15@example.org,FRANCIA,VIZCAYA,Hogar,NINGUNA,11,1183.91€,3831.457328840271,16-04-2024,,sí
+381,Gertrudis,rocha,,secheverria@example.com,ESPAÑA,CIUDAD,Ropa,,3,684.72,,07-09-2023,,sí
+624,berta,Seguí,,tamara23@example.org,España,Girona,???,###,4,1286.22,dos mil,,###,1
+0147,An4,Pastor,45 años,kesparza@example.com,España,,Alimentos,,6,1099.87,2441.1280954585186,21/11/22,OK,FALSE
+85,,Miralles,,juan64@example.org,FRANCIA,,???,esas,9,1450.77,2892.3956353622725,18/08/25,,sí
+151,M4ria,VIGIL,treinta,gerardoprats@example.com,FRANCIA,???,Ropa,comunicación,7,1461.73,4628.6122655314975,2023/01/16,Cancelado,no
+,,méndez,treinta,cloeosorio@example.net,Portug4l,,Electrónica,###,18,777.91,1348.3760088791153,2024/12/14,###,
+,aurora,Torrecilla,-5,agarate@example.com,,,Hogar,,14,1446.98,3566.2539955188777,17/11/2022,###,sí
+0330,emiliana,BARRENA,-5,deboramontesinos@example.net,FRANCIA,,Juguetes,DÓNDE,16,mil,3290.5231936044574,2025-07-30,Pendiente,sí
+7,Renato,OLIVA,treinta,ecantero@example.org,España,VALENCIA,Hogar,psoe,NaN,1224.95,637.5449524870022,16/10/25,Pendiente,TRUE
+0823,maría carmen,MACIAS,-5,andrespoloexample.org,ESPAÑA,,Alimentos,###,5,1305.46,3000€,05/12/2024,OK,0
+735,nazario,franch,treinta,sabaterfito@example.org,FRANCIA,ALMERÍA,Juguetes,SÍ,3,602.56,716.0897656996266,2025/07/26,OK,sí
+0920,Cruz,Rodríguez,treinta,rbenitez@example.net,???,???,,PROPIO,16,614.23,3178.6486925861473,24/01/25,,sí
+,M4ria,chaparro,999,trini12@example.com,,,Hogar,,19,mil,708.3160980558785,2023-02-14,,False
+0165,CÁNDIDO,ENRÍQUEZ,999,camilo04@example.org,España,Almería,Juguetes,,6,mil,3900.9647569755184,02-03-2025,OK,1
+0500,Dionisio,teruel,-5,rosaliacoll@example.org,,Salamanca,Electrónica,,7,505.14,,2022-12-15,Pendiente,0
+452,Pedro,Oliver,45 años,dalila77@example.org,ESPAÑA,,Electrónica,puede,15,390.63,4384.522767482746,04/02/2025,Entregado,0
+0491,TANIA,COLL,,wbarba@example.net,FRANCIA,LEÓN,Electrónica,proceso,dos,782.13,dos mil,28-08-2025,,True
+979,LEANDRA,MILLA,,xchaves@example.net,Portug4l,???,Hogar,,10,712.59,2895.12366838639,2025/02/11,Entregado,True
+120,judith,alvarez,-5,benigna15@example.com,FRANCIA,Cáceres,,FINAL,8,461.54,2559.0160987409326,01/06/2024,###,1
+288,Jovita,Espada,23,lamasanastasio@example.com,Portug4l,,Ropa,###,19,41.5,4372.253199731134,2023/10/08,OK,0
+,AMANCIO,ARANDA,22,alejoaguirre@example.net,Portug4l,???,Juguetes,###,20,1215.09usd,4515.385922653522,05/11/23,Cancelado,False
+88,evaristo,villaverde,45 años,fusterbernabe@example.org,Portug4l,???,???,,5,439.23,1738.3539353371264,2023/05/03,OK,0
+,Flora,garmendia,62,tsalvador@example.com,FRANCIA,Madrid,Electrónica,###,NaN,274.07,3649.1546013425677,2023/07/28,,0
+954,Coral,HERVÁS,treinta,uurrutia@example.net,ESPAÑA,MELILLA,Hogar,busca,7,824.82,4809.384889563372,22/03/2023,Pendiente,1
+0943,M4ria,mosquera,75,romerofernando@example.net,Portug4l,Albacete,Alimentos,,9,1388.53,3976.0771218729355,09-07-2025,Pendiente,
+0874,TRISTÁN,Torrecilla,treinta,umayoral@example.com,,Melilla,Juguetes,###,15,342.88,100.1791405650857,2024-05-25,,
+,Sarita,Rey,-5,ymurillo@example.net,espana,,Hogar,sola,###,30.53,4561.299021455332,29/07/2025,,
+609,,carrera,28,garridocharo@example.com,FRANCIA,???,Hogar,peso,16,1302.03,336.4096696237016,13/10/23,Cancelado,True
+988,ale,bravo,-5,juanatoledo@example.net,Portug4l,La Coruña,Electrónica,MEJORES,10,295.26,1982.3542331934252,2023-10-31,,True
+0618,Rebeca,Boix,999,dballester@example.com,ESPAÑA,Teruel,,QUIEN,19,962.43usd,3450.0537060982865,2023-01-14,Pendiente,FALSE
+229,Ju4n,PIQUER,-5,imunoz@example.org,???,,Juguetes,###,11,914.58,3830.884015975081,2024/03/26,Cancelado,0
+239,Tere,LLOPIS,999,piligras@example.net,espana,Málaga,,###,20,1309.69,2868.763779269295,2025/06/11,###,FALSE
+761,fausto,IRIARTE,,wilfredonoguera@example.net,???,???,Ropa,###,8,1312.73,4241.899597803865,2023/07/02,,True
+54,Fernanda,Figueras,-5,ana-belen30@example.org,???,GUADALAJARA,Hogar,pasó,18,844.72,4369.30078744925,24-07-2025,OK,True
+328,Gala,TUDELA,999,iroura@example.org,Portug4l,???,,,dos,82.91,1777.9654010663164,04/07/25,OK,True
+,JOSEP,guillén,999,zcuenca@example.com,FRANCIA,,,sobre,6,1025.1,3480.5531214471366,2023/12/19,,1
+0443,máximo,Duran,,genovevaposada@example.net,Portug4l,???,Hogar,,8,577.86,2468.0810162950115,13/05/2023,,False
+,An4,CERRO,45 años,nuneztania@example.org,España,???,Hogar,###,3,549.31,911.2443278839924,2024-03-29,###,0
+0759,Ciriaco,carreño,999,curroserna@example.net,espana,,Electrónica,NECESIDAD,10,767.85,,2023-02-20,Pendiente,0
+,Aurelia,araujo,-5,tormogeorginaexample.net,espana,???,Hogar,MAYO,NaN,mil,2403.163421653817,26/09/24,Cancelado,FALSE
+833,Amador,roma,22,silviovillanueva@example.com,,???,Alimentos,,3,1057.6,4934.039994315362,,###,FALSE
+,Ju4n,parejo,999,tamaragibert@example.com,ESPAÑA,???,Hogar,###,8,100.72None,1108.8847484132818,ayer,Pendiente,False
+349,Efraín,SANTAMARIA,28,narvaezheliodoro@example.com,España,,Ropa,,17,170.11EUR,2542.4218916805235,2023-05-21,,TRUE
+31,Visitación,BRU,38,tormofabricio@example.com,,GUADALAJARA,Ropa,ANTERIOR,9,1088.25,1422.1635293420256,12/03/2023,Cancelado,no
+0178,Hugo,Manzanares,,dpino@example.org,FRANCIA,LAS PALMAS,,CUERPO,5,159.81,1616.0003722869565,02-01-2023,###,no
+870,RODOLFO,Campos,treinta,,España,Murcia,,,17,751.76EUR,2339.853365600306,29/09/24,OK,TRUE
+965,FULGENCIO,leon,-5,dmarino@example.org,,???,Alimentos,###,17,1013.32,4995.645073453704,07/07/24,###,TRUE
+319,trinidad,Casals,,,???,Ceuta,Electrónica,tipos,10,1301.42,1823.536883679357,2024-10-29,,sí
+,américa,CARRIÓN,999,juanita69@example.com,???,,Hogar,###,8,422.11,4911.478879415219,02/04/2024,OK,0
+,marcos,roselló,-5,jenaromacias@example.net,FRANCIA,???,Juguetes,ZONA,3,804.06,NaN,2023/08/30,Entregado,sí
+162,salomón,revilla,45 años,paz96@example.net,Portug4l,,,IR,16,1496.22,1947.4918558172371,202X-13-99,Pendiente,FALSE
+,Saturnina,Acuña,45 años,masclarisa@example.com,,Palencia,Juguetes,ELLO,19,150.68,2106.678783411279,17/07/2023,###,1
+0778,Basilio,PARDO,treinta,rosaeduardo@example.net,,Alicante,Ropa,,6,1379.27,357.2701549074056,07/01/2025,OK,
+544,ABEL,CASTRILLO,45 años,nebotcirino@example.org,ESPAÑA,???,Ropa,ESTOY,7,269.78,1330.0802652622472,25/04/23,Cancelado,FALSE
+,Joan,NEIRA,999,felicidad65@example.com,FRANCIA,???,Hogar,de,17,426.44,4321.8467074586915,10-06-2025,Entregado,True
+,Teodoro,suarez,999,matias77@example.org,???,,Ropa,,14,559.22,1971.2070500808172,21/12/23,###,1
+55,hermenegildo,larrañaga,32,luchoibarra@example.com,ESPAÑA,,Electrónica,,14,1268.51,3071.7306698719694,2024-05-11,###,TRUE
+264,Máxima,Reig,999,holiva@example.net,ESPAÑA,???,Juguetes,###,7,995.42,1929.1293378785626,12-07-2023,Pendiente,TRUE
+,Juan,MEDINA,-5,ripollnarcisa@example.org,,???,???,,19,1191.76,4827.714761763405,21/04/25,Pendiente,no
+970,Bautista,palomo,71,kbarcelo@example.com,???,???,Juguetes,,2,80.74,4862.479770418535,21/01/2025,Pendiente,1
+678,ALBINA,portillo,45 años,arranzemilio@example.com,ESPAÑA,GIRONA,Ropa,blanco,11,mil,1922.527248663266,2023-03-16,Pendiente,False
+222,maría,campoy,,lllopis@example.net,ESPAÑA,Cádiz,Ropa,,13,1184.77€,3456.849558663373,04/12/2023,Cancelado,False
+114,sandalio,barral,999,eugeniaechevarria@example.net,???,Guadalajara,,###,7,660.49,4096.638184342248,14-02-2025,OK,0
+,Cecilia,alcaraz,45 años,agustinamorillo@example.net,,ALMERÍA,Juguetes,,13,1453.24,2460.1264913315904,09/05/2024,Cancelado,1
+502,Ju4n,MANZANARES,,egallart@example.com,España,???,???,###,14,1053.5,dos mil,2025/10/23,Cancelado,no
+0194,LEYRE,vaquero,999,arielpedraza@example.com,Portug4l,,Electrónica,METROS,8,98.98,3000€,2023/07/03,,0
+175,Víctor,PALMER,,,España,Toledo,???,cierta,20,958.12,3276.4339579690777,2025/03/16,Cancelado,True
+0967,juan pablo,OLIVERAS,,bustamantelisandro@example.com,España,CÓRDOBA,Electrónica,NOVIEMBRE,17,618.28,3574.93533767654,ayer,Pendiente,no
+,AMANCIO,ARANDA,22,alejoaguirre@example.net,Portug4l,???,Juguetes,###,20,1215.09usd,4515.385922653522,05/11/23,Cancelado,False
+,,ECHEVERRÍA,,pinamoises@example.net,???,???,,,dos,372.63,1829.738836124073,15/10/2024,Entregado,FALSE
+18,Santiago,LOZANO,34,orianabenavent@example.net,España,???,Alimentos,,17,177.89,231.48880322902315,21/04/23,###,no
+19,Rosaura,JIMENEZ,999,julian58@example.com,ESPAÑA,,,###,10,833.85,1901.9349328414833,11/10/2025,###,TRUE
+424,TONI,,999,lcarvajal@example.org,FRANCIA,Salamanca,Juguetes,###,dos,925.22,35.72051148944503,10/12/2023,,FALSE
+144,,PELÁEZ,-5,elpidio76@example.com,espana,Huesca,Alimentos,POPULAR,###,92.59,3836.5424205668614,14/07/2025,Entregado,no
+,toño,UGARTE,45 años,josevergara@example.com,espana,CÁCERES,Electrónica,###,16,1293.99,2319.186954223086,,OK,no
+0477,TERESITA,MATAS,45 años,zmelendez@example.net,espana,???,Ropa,solo,6,1030.97,519.3011057747581,2023-01-28,OK,False
+0429,Ju4n,Benavides,-5,marinosegura@example.net,espana,CASTELLÓN,Juguetes,música,3,1297.2,3503.792719023054,24/07/2025,Cancelado,1
+305,Sosimo,Camacho,-5,alcolealucho@example.com,España,León,Ropa,,12,531.54,3068.652579908776,2023-02-23,Entregado,True
+926,concha,borja,-5,qhoyos@example.org,España,LA CORUÑA,???,,15,367.59,3153.2696118457598,10/12/23,###,
+,EZEQUIEL,BENITEZ,72,ines22@example.net,espana,BURGOS,???,PACIENTES,3,719.14,3000€,30-04-2023,OK,FALSE
+32,manola,,45 años,,ESPAÑA,ÁVILA,,###,1,863.23,929.9747152465078,,Entregado,False
+452,Pedro,Oliver,45 años,dalila77@example.org,ESPAÑA,,Electrónica,puede,15,390.63,4384.522767482746,04/02/2025,Entregado,0
+723,Ileana,barrera,45 años,chus51@example.org,Portug4l,TERUEL,Ropa,INDUSTRIA,4,59.74None,4956.664759138602,01-01-2025,Pendiente,False
+,beatriz,MAYO,45 años,gblanes@example.net,Portug4l,,Electrónica,###,13,1336.34,1292.088507569773,2024-12-19,,no
+0435,Valero,VENDRELL,-5,eneiraexample.com,espana,,???,expresión,8,1484.36,,2025/09/25,Cancelado,False
+215,Ricardo,ANAYA,45 años,,???,Málaga,Electrónica,,3,983.97,1244.5086313828092,08/09/2024,Pendiente,
+812,Juan pablo,franch,-5,vvilarexample.org,???,,Juguetes,ESPAÑOLA,20,150.56,3000€,2025/05/07,Entregado,1
+736,tania,Bru,-5,gpalacios@example.org,,???,Ropa,dos,9,127.84,1465.2103493199472,13-07-2023,Pendiente,FALSE
+,An4,salinas,treinta,eva-mariasedano@example.net,espana,,???,,10,85.2,3771.9611204284015,2024-08-09,Pendiente,False
+0327,águeda,BARROS,45 años,cardonapablo@example.com,espana,,,GRUPO,14,1189.73EUR,2260.373690333723,22/12/24,OK,0
+561,María cristina,Cabo,999,jperea@example.net,Portug4l,???,Alimentos,NATURALEZA,20,421.93,3324.53054297672,2023/01/01,###,
+360,Aurelia,GRANADOS,999,nayara01@example.com,espana,,Electrónica,SER,19,109.55€,3628.1181686135424,18-07-2023,Pendiente,
+701,Seve,Luján,-5,martinviviana@example.org,espana,Ávila,Ropa,FUENTES,16,1435.81,2095.172268091596,2022/11/23,OK,FALSE
+925,anastasia,donoso,999,,Portug4l,CÁDIZ,???,###,10,99.08,2427.311761809531,09/03/25,###,0
+476,ALMUDENA,Llanos,999,bsola@example.net,espana,???,???,###,4,513.97,2574.4973123349964,2023/09/27,OK,0
+,África,blanco,45 años,navarroisaias@example.net,espana,,Hogar,###,10,1085.88,4706.572982883493,2025/07/11,,sí
+0630,Andrés Felipe,VIÑAS,-5,eladiofabregat@example.org,,CANTABRIA,Alimentos,,18,243.92,601.0179358437864,09-01-2025,Pendiente,
+0148,Juliana,blanco,999,jalcala@example.net,FRANCIA,???,???,noche,11,1381.95,2832.095728140399,07/12/2024,Cancelado,False
+,Gisela,RODRÍGUEZ,,bouteofilo@example.net,España,,Alimentos,LLEGAR,17,253.09,,202X-13-99,Pendiente,
+361,alejo,castilla,-5,mar39@example.com,ESPAÑA,ALICANTE,Juguetes,,,971.43usd,dos mil,21-06-2024,###,0
+84,MARINO,elías,treinta,,,,???,###,5,911.36,3069.2099241127435,05/03/24,OK,TRUE
+849,MARTINA,Rebollo,-5,rosaura55@example.com,???,,???,este,NaN,1140.52,,09/01/2025,OK,sí
+,M4ria,ruiz,59,martinfortunato@example.org,???,???,Hogar,###,9,53.91,4753.270297558621,2025-05-23,OK,FALSE
+,cayetano,chaves,-5,larranagavilma@example.org,,Lleida,Juguetes,ORDEN,17,383.33,4387.487938098899,11/01/25,Cancelado,1
+0882,Alba,sancho,45 años,ruben14@example.com,???,,???,###,11,666.71,3000€,30/12/2023,Pendiente,sí
+,Darío,cabanillas,78,domingoflavio@example.com,España,Córdoba,???,,12,1317.45,2864.3959665948237,29/06/2025,Cancelado,1
+956,EUFEMIA,sanjuan,,armengoljoaquinexample.net,espana,Almería,Alimentos,,dos,1062.38,3523.7309223252223,mañana,Pendiente,TRUE
+,Carmen,ANTÚNEZ,treinta,montesinosartemio@example.com,FRANCIA,Toledo,???,CIERTA,dos,447.2,3405.6027666178898,,Entregado,1
+0063,BENJAMÍN,BAQUERO,-5,benitoferrer@example.com,ESPAÑA,???,Juguetes,,2,1184.89,dos mil,20-11-2024,Cancelado,TRUE
+285,,PRATS,treinta,josegallego@example.com,Portug4l,,Ropa,###,12,1463.46,dos mil,2024-12-01,,0
+0177,Alejo,Girona,treinta,fabianacarbo@example.com,Portug4l,GIRONA,,,14,74.52,624.8637597486703,08-08-2025,OK,
+,corona,Niño,45 años,flaviogarrido@example.net,Portug4l,Barcelona,Electrónica,,20,915.53,dos mil,2022/11/25,OK,FALSE
+856,Azahar,pino,treinta,adoracionvaquero@example.com,España,LEÓN,Electrónica,policía,15,333.82,1415.133537448642,05-09-2024,Cancelado,
+501,rebeca,POLO,45 años,maximianocamino@example.net,Portug4l,VIZCAYA,Alimentos,era,16,763.87,1524.0575743458696,04/07/2024,Entregado,True
+0710,An4,Valenciano,45 años,caceresbaldomero@example.org,,,Electrónica,grupo,11,372.83,204.30455963833626,2022/11/16,OK,sí
+180,maricela,bonilla,999,saludnavarrete@example.org,,,???,###,17,164.17,dos mil,04/11/2023,Cancelado,TRUE
+25,,Bartolomé,,eligio92@example.net,espana,Palencia,Alimentos,###,15,493.63,3762.5290195383764,2023/02/05,Entregado,0
+664,Manola,CUADRADO,45 años,fabricio59@example.org,España,Santa Cruz de Tenerife,Ropa,otras,11,365.86,,21-09-2025,Pendiente,1
+973,JOAQUÍN,cabello,36,porterobernarda@example.com,espana,???,Ropa,medios,17,1331.43,4525.124167266164,2024/12/30,OK,no
+179,nicolasa,RINCÓN,999,americafranch@example.com,,,???,,18,950.71,1459.9916824414609,22/09/2023,OK,sí
+763,,madrigal,-5,cozarangeles@example.net,ESPAÑA,GUIPÚZCOA,Electrónica,###,12,27.17,4685.923224862334,16-03-2023,###,sí
+876,Mar,Rey,61,batlleanastasio@example.net,,???,???,,5,337.73,2890.750535991592,2024/10/07,,no
+,daniel,RIBERA,,susanitavalle@example.com,ESPAÑA,HUELVA,Alimentos,ESTADOS,17,79.75,1787.639830783235,07/11/2022,Cancelado,TRUE
+,Narcisa,MENDIZÁBAL,treinta,ambrosiojulian@example.com,FRANCIA,CIUDAD,Electrónica,,15,489.93,2022.1759958079683,20-10-2023,,sí
+529,JAIME,CARRETERO,65,xpineda@example.net,ESPAÑA,,Juguetes,SEA,NaN,567.99,2037.5902744335776,2024/03/09,OK,
+0347,An4,Carbó,treinta,bravonereida@example.net,Portug4l,Baleares,Juguetes,empresa,5,1354.25None,2102.3334357589038,15/09/25,Cancelado,FALSE
+0418,LALO,MONTENEGRO,33,farnaiz@example.net,ESPAÑA,Málaga,Hogar,contrario,14,103.61,1674.251569528684,22/02/2025,Cancelado,True
+475,leonor,cabanillas,999,virgilio55@example.net,Portug4l,Baleares,Hogar,DISTINTAS,16,1464.64,1136.8942867821368,2023/09/26,OK,False
+0514,CHE,BELMONTE,80,pcruz@example.org,,NAVARRA,Juguetes,###,12,842.88EUR,3030.0407320219697,27-04-2023,Pendiente,sí
+,Celestina,MULET,-5,espanolepifanio@example.net,???,,Ropa,garcía,12,319.86$,3676.2334473638894,2023/09/14,,sí
+386,Ricardo,Jover,,emilia14@example.com,España,Tarragona,Hogar,D,15,214.68,861.2395872480743,ayer,Pendiente,TRUE
+,,RODRÍGUEZ,treinta,vallesblanca@example.net,España,Castellón,Hogar,CONSEJO,12,529.89,746.9722816272196,2025/05/22,Pendiente,sí
+75,Ignacio,POLO,45 años,jose-ignacioblanca@example.net,ESPAÑA,???,Alimentos,,4,43.74,4568.577104007802,2024/05/19,OK,0
+602,Ju4n,becerra,,aznarmaximiliano@example.org,???,Córdoba,,###,9,541.09,4828.287083290655,2025-10-09,Cancelado,0
+0537,Alejandro,BERNAD,45 años,jalberola@example.net,???,???,Juguetes,###,17,1141.21,3871.858916236415,2025/06/08,Cancelado,
+,Mirta,Palma,65,isidoraasensio@example.org,FRANCIA,???,Hogar,b,15,600.07,2312.1223481801753,10/05/25,Entregado,
+663,Jose Luis,PLAZA,,francisco-javierbenavent@example.org,FRANCIA,???,,bien,2,752.49,2373.25146643268,26/11/22,Entregado,1
+803,An4,Ordóñez,treinta,aaronduranexample.com,Portug4l,MÁLAGA,Electrónica,MÚSICA,17,693.81,537.3990268574942,25/10/2023,OK,True
+,Ildefonso,MADRIGAL,45 años,clotildeprado@example.org,Portug4l,TARRAGONA,Alimentos,,20,308.75,2676.2348128938897,2024-05-24,###,no
+,ELÍAS,,27,tvalverde@example.org,espana,???,Juguetes,OTRAS,,1159.83$,4329.172285112257,18-03-2024,Pendiente,0
+0117,Eusebio,ARRANZ,999,cayetanajover@example.net,espana,,Alimentos,,7,784.07,NaN,2023/09/26,Entregado,False
+313,AMALIA,TELLO,999,herminiapallares@example.com,ESPAÑA,???,Electrónica,###,12,620.83$,3243.9332961840673,2024-05-13,Cancelado,False
+436,Danilo,GORDILLO,70,marcelinobaro@example.org,???,,Ropa,,1,808.4,3904.7608012741316,06-03-2023,OK,TRUE
+,marcelino,blázquez,999,macario94@example.com,España,ALMERÍA,Juguetes,RODRÍGUEZ,17,603.84,3488.316469535057,05/05/2025,,True
+,teo,cámara,,balaguervalentina@example.com,ESPAÑA,???,???,FRENTE,18,1141.92,NaN,202X-13-99,Cancelado,True
+,PEDRO,cabrera,45 años,marciaagustin@example.com,FRANCIA,,???,###,20,1425.46,745.3967552804778,2024-09-11,Cancelado,0
+431,silvestre,Español,treinta,,ESPAÑA,,,,19,795.65,1058.066176442748,2025-01-01,Pendiente,False
+0661,yago,LOSADA,,evita19@example.net,FRANCIA,???,Ropa,,4,342.59,3472.774754816438,2025-04-22,###,False
+523,Ágata,VÉLEZ,29,ematorrents@example.org,Portug4l,,Hogar,###,8,958.38,908.5210294326346,26/09/2024,Cancelado,0
+936,jose ignacio,GALVÁN,45 años,jjodarexample.com,???,Barcelona,Alimentos,,9,675.11,3825.7819805066747,2023/08/21,Pendiente,TRUE
+,LUCIANA,Sanz,treinta,naranjoatilio@example.com,,GUIPÚZCOA,Juguetes,A,11,1211.87,4132.160772528436,ayer,Entregado,FALSE
+567,maribel,Vigil,treinta,asuncion63@example.org,???,,Alimentos,,11,1182.12,2976.1963675049374,29/03/2025,###,TRUE
+,noé,PORRAS,-5,banosceferino@example.net,ESPAÑA,Valladolid,???,###,dos,937.06,1623.4157571694545,2025/07/20,###,TRUE
+,Octavio,MÉNDEZ,-5,perezrodrigo@example.com,España,HUESCA,Hogar,,8,963.52None,3932.982249618421,12/04/25,OK,sí
+1,amor,Nadal,45 años,gdiaz@example.com,España,???,Electrónica,posible,,760.51$,3509.6116182152773,19-12-2022,###,TRUE
+825,An4,Ruano,999,jgiralt@example.org,espana,Cuenca,Juguetes,RODRÍGUEZ,18,757.05,1154.891911609546,2024/11/25,Entregado,True
+182,VERÓNICA,VALCÁRCEL,999,rfuente@example.net,,,???,PROPIOS,7,mil,943.0131418462951,17/11/22,Entregado,1
+,juan manuel,GALAN,45 años,gloriamarino@example.org,???,Huesca,???,ha,17,375.72,3451.5982015602576,12/08/2025,Pendiente,0
+0622,,trillo,treinta,colljenaro@example.net,,,Electrónica,alguna,11,1289.93,2315.5567782464623,2025-04-03,,1
+,,iglesia,45 años,sabinavargas@example.org,???,Segovia,Electrónica,,5,855.78,4796.723843590274,2024-02-15,OK,0
+405,M4ria,CAÑAS,,damianbaquero@example.net,,TOLEDO,Ropa,BUSCAR,3,162.68,,2023/03/22,Pendiente,TRUE
+613,Casemiro,colom,37,chaparroartemioexample.net,???,,???,silencio,7,956.54,4879.11411980381,mañana,###,FALSE
+814,ricarda,BARRAGÁN,,tcasanovas@example.com,FRANCIA,NAVARRA,,###,18,663.32,1568.6280372482445,2023-04-05,Cancelado,FALSE
+0769,Ju4n,PINTOR,treinta,bcanellas@example.com,FRANCIA,Zaragoza,Alimentos,###,3,1028.28,3809.876057327246,13-02-2024,Pendiente,FALSE
+407,hernán,Guerra,999,felixbaro@example.com,España,,Ropa,,19,1106.69,957.3898006761204,04-02-2023,Cancelado,FALSE
+779,TEODOSIO,Villalobos,999,jtoledo@example.net,España,,Hogar,chile,dos,1328.8,2452.7938775655066,24/01/25,,FALSE
+0726,clemente,villar,20,aureliano33@example.net,,CÓRDOBA,Alimentos,,14,235.12$,48.037745022490256,03/12/24,Pendiente,1
+,An4,VILLAVERDE,78,reinaldotoledo@example.org,,,Juguetes,CABEZA,14,557.6,1763.2616168062823,03/10/24,Entregado,no
+494,Cayetano,LASTRA,45 años,qmena@example.com,???,MELILLA,Alimentos,###,6,985.6,1703.0624732584793,22/04/2025,Cancelado,TRUE
+0462,maricela,JUÁREZ,,jose-angelperea@example.org,,ÁLAVA,Electrónica,###,dos,234.3,4101.971607348432,2025/01/22,Pendiente,1
+0029,silvia,Tejero,,ericlanda@example.com,ESPAÑA,Salamanca,Juguetes,,7,535.46,2984.8134896077727,26/08/24,Entregado,
+51,LUIS ÁNGEL,céspedes,60,valverdenuria@example.com,espana,Ceuta,Alimentos,SIGUIENTES,1,265.5usd,3730.8697224196385,2025/01/31,###,False
+,Mamen,lluch,44,loida78@example.com,FRANCIA,CASTELLÓN,Alimentos,eran,18,344.95,3945.2127598331485,27/09/2025,Cancelado,
+0378,Ju4n,Machado,,vvillalonga@example.org,Portug4l,Albacete,Juguetes,BUENA,8,344.25,2583.968498923988,20-05-2025,OK,0
+0799,calixta,GUITART,45 años,iris98@example.net,España,SANTA CRUZ DE TENERIFE,???,FINALMENTE,16,33.38EUR,2133.5620884584946,2024/02/29,OK,True
+,M4ria,Galán,999,zuritamacarena@example.net,Portug4l,,Alimentos,###,6,1439.17,,26/09/23,Cancelado,
+106,TEO,bou,,cristobal62@example.net,España,,Juguetes,###,8,453.46,dos mil,,,
+,Marcia,,treinta,soledadclavero@example.net,Portug4l,???,Electrónica,###,5,1323.81,4384.209235812404,pronto,Cancelado,False
+840,AMANDO,catalán,-5,jose-manuel63@example.org,España,León,Electrónica,###,17,278.24,1209.448672380644,16-11-2023,Entregado,1
+,atilio,Peiró,-5,ana-belenguardiola@example.net,FRANCIA,PONTEVEDRA,Hogar,###,12,659.31$,dos mil,2023-07-06,,0
+,Prudencia,salmerón,,francisco-javiergibert@example.org,Portug4l,GUADALAJARA,Electrónica,PERO,13,1014.05EUR,4819.535299068579,08-12-2023,OK,
+133,An4,Moraleda,999,maria-doloresarteaga@example.com,,Valencia,Alimentos,###,8,91.57usd,dos mil,02/07/2023,Entregado,True
+0622,,trillo,treinta,colljenaro@example.net,,,Electrónica,alguna,11,1289.93,2315.5567782464623,2025-04-03,,1
+356,Soledad,Ayuso,29,javigonzalez@example.org,ESPAÑA,GIRONA,Ropa,###,###,605.69€,910.7349485943671,202X-13-99,Cancelado,1
+,candelas,rozas,999,ernestoconde@example.org,,???,,,4,1493.07,dos mil,24-08-2025,Entregado,0
+683,Manuelita,Vallejo,treinta,umiralles@example.com,espana,???,Alimentos,OBSTANTE,8,1308.36,3917.67271737361,13/05/2025,Cancelado,
+0828,marcial,ANAYA,,bruosvaldo@example.org,España,,???,###,9,568.38€,4932.613433786516,07-10-2024,OK,TRUE
+,teo,cámara,,balaguervalentina@example.com,ESPAÑA,???,???,FRENTE,18,1141.92,NaN,202X-13-99,Cancelado,True
+0623,M4ria,Almansa,,reina46@example.net,España,???,Electrónica,ANIMALES,10,837.5,292.9985058733472,19-06-2023,###,
+0605,,Prada,999,leopoldoaguila@example.org,Portug4l,,Ropa,,13,203.88,3684.048949962256,2025/02/13,###,False
+985,,manzanares,treinta,palmerguiomar@example.com,???,,,español,9,152.29,3184.3013835596294,2025/02/01,Cancelado,True
+,Reinaldo,Segura,45 años,benitoangulo@example.com,???,,Ropa,,16,1438.0,2125.474973250605,2025/07/23,Cancelado,1
+0958,TERE,BADÍA,-5,dmorera@example.org,España,,???,CULTURAL,4,166.28,3000€,25/07/24,,False
+108,Ju4n,bello,treinta,clasa@example.org,FRANCIA,CÁCERES,Hogar,###,18,500.94,dos mil,2024/12/28,Entregado,False
+0141,Eustaquio,rodrigo,29,bluna@example.org,Portug4l,???,Hogar,ELECCIONES,dos,1206.83,3000€,30-06-2024,Cancelado,False
+218,ANACLETO,villanueva,999,abigail86@example.net,,???,???,###,3,636.25,4550.672473162032,2023/03/01,Cancelado,
+,imelda,TEJADA,18,juradoespiridion@example.org,???,,Juguetes,###,13,1455.89,3208.833122162037,24-12-2022,Entregado,False
+0363,An4,montserrat,-5,manu12@example.net,España,,Juguetes,DEBE,NaN,170.87,860.6807109222418,18/06/25,OK,sí
+302,angélica,diez,45 años,julio61@example.net,ESPAÑA,,???,###,6,mil,950.1997569768321,25/11/22,OK,
+346,M4ria,PACHECO,999,gimenofatima@example.com,,GRANADA,Ropa,###,5,1203.64,2299.1777889407,2025/09/23,Entregado,0
+0579,M4ria,Cerdá,45 años,qrojas@example.net,ESPAÑA,???,Alimentos,uso,3,490.2,767.3452118859706,2023/03/05,###,no
+23,AZENETH,Mena,-5,chuy02@example.org,FRANCIA,La Coruña,Ropa,BASE,5,1061.1usd,2334.9622737222417,,,True
+712,José Luis,BALLESTEROS,treinta,sorayacatalan@example.org,FRANCIA,Santa Cruz de Tenerife,Ropa,plaza,18,1133.49,,2024/06/18,Entregado,1
+0134,GUADALUPE,ARNAIZ,-5,oscarcabezas@example.org,espana,,Ropa,,4,1158.29usd,328.7212257245088,02/12/22,OK,False
+,REMEDIOS,uría,19,graciano78@example.org,España,,Electrónica,###,8,40.88,,29-10-2023,OK,False
+872,MAXI,Toro,41,uvicens@example.org,FRANCIA,Girona,Hogar,,20,1376.01,,11-11-2022,###,sí
+842,nadia,OROZCO,30,zcuetoexample.org,España,???,Electrónica,###,1,11.88,4151.585741415557,10/03/23,###,TRUE
+0254,Ximena,PINTO,45 años,eugenia79@example.net,Portug4l,HUELVA,Hogar,duda,10,1059.37,NaN,mañana,Cancelado,0
+0011,Marianela,BORRÁS,,marcelinosoto@example.org,ESPAÑA,???,Alimentos,###,18,994.5,1096.327483086733,202X-13-99,Entregado,FALSE
+,Felipe,Roldán,treinta,,FRANCIA,???,Electrónica,,4,76.39,2290.996947015879,09-04-2025,###,
+794,consuelo,Andres,59,castejoncarla@example.com,espana,,Electrónica,DIRECCIÓN,dos,926.13,2486.9712867326816,30-03-2024,Cancelado,1
+,An4,Amador,999,qbelmonte@example.com,ESPAÑA,Palencia,Juguetes,###,17,297.87,2061.563465063412,2023/09/14,Pendiente,TRUE
+,Ju4n,Hurtado,999,gbernat@example.net,,,Juguetes,###,10,324.2,NaN,27/11/24,,True
+0095,PATRICIO,benito,45 años,odalisarjona@example.org,Portug4l,Álava,Hogar,###,15,202.26,2798.398023003844,2024/10/03,OK,True
+,CIPRIANO,Feliu,,cabezaporfirio@example.net,ESPAÑA,???,Alimentos,ESPECIALMENTE,3,376.01,1431.7548419316004,2023-04-29,OK,TRUE
+0844,ALMUDENA,alcázar,64,maria-jesusvidal@example.org,España,,Alimentos,proceso,18,997.66,352.91648810116635,20/09/2025,OK,FALSE
+324,Águeda,garcés,19,diazfrancisco@example.net,,HUELVA,,###,5,9.6,2883.288632857337,11/07/2024,###,sí
+,jenny,CÓZAR,treinta,xcerro@example.com,???,???,???,,NaN,25.81,3367.4136255500302,24/05/24,,FALSE
+15,María Cristina,Hidalgo,,cbilbao@example.net,FRANCIA,???,Hogar,cultura,5,820.66,748.9879899817385,2023/10/18,Cancelado,True
+0948,M4ria,REGUERA,45 años,antonpili@example.com,España,Salamanca,,,14,140.07,3331.639065959216,pronto,,1
+0216,Sonia,SANCHO,45 años,baudelio23@example.org,ESPAÑA,???,Ropa,POSICIÓN,15,948.42,2622.064423728992,2025/05/25,Cancelado,0
+228,JACINTA,Estevez,999,paloma65@example.net,espana,???,,programa,19,540.16,4415.291856672398,01/08/2025,###,1
+815,Gracia,gil,29,mboix@example.net,???,???,Alimentos,VIVIR,13,1334.28€,dos mil,2024-05-11,Pendiente,
+806,Anacleto,Torrents,-5,marquezamado@example.org,FRANCIA,???,Electrónica,base,17,1337.03,3959.4018017135086,11-02-2025,###,
+,Pía,aragonés,999,vgalloexample.net,FRANCIA,CASTELLÓN,Electrónica,volver,18,1232.66usd,762.6704631877732,mañana,Entregado,1
+517,lorenzo,PAGÈS,-5,ruben80@example.net,???,???,,FUTURO,19,1374.93,dos mil,2025/07/09,OK,0
+0598,MANOLO,DONAIRE,45 años,fvilaplanaexample.org,España,???,Ropa,###,4,814.18,4402.3321319757015,2025/03/25,Cancelado,True
+196,Benjamín,urrutia,treinta,cifuentesfernandoexample.net,espana,Teruel,Hogar,,6,240.25,3308.9371181236816,2023/07/06,OK,False
+289,Rogelio,LAMAS,-5,elpidio27@example.com,,GIRONA,???,baja,11,1104.96EUR,563.7230531941755,31/10/24,Entregado,FALSE
+,Elena,Pino,52,emigdio50example.org,espana,???,Ropa,país,16,632.45,2550.459545799261,2024/06/15,OK,TRUE
+0997,Lara,armas,45 años,yaizaayllon@example.net,Portug4l,???,Juguetes,PALABRAS,5,330.74,4181.11901418243,04-10-2023,OK,True
+,Pepita,Viñas,treinta,pelaezjuan@example.com,Portug4l,,Alimentos,###,18,112.13,2936.2804874346584,29/01/24,Pendiente,no
+,Pepita,Viñas,treinta,pelaezjuan@example.com,Portug4l,,Alimentos,###,18,112.13,2936.2804874346584,29/01/24,Pendiente,no
+0157,Loreto,MILLA,-5,,ESPAÑA,Valencia,Alimentos,,16,1288.06,1147.5074938728192,17-10-2023,Cancelado,TRUE
+,,Fabra,treinta,nguardia@example.org,espana,???,Hogar,,###,1062.72,3536.8659454163544,2025/04/22,,
+923,Bernardita,BARCO,,feliciarocha@example.org,FRANCIA,León,Alimentos,###,18,966.66,3307.0983588875683,2025-04-17,OK,sí
+0478,Magdalena,Llopis,-5,alemanyseve@example.com,España,Madrid,Alimentos,###,13,755.77,,2025-03-29,OK,1
+0902,MARITA,Mariscal,26,oelias@example.com,espana,,Juguetes,ciento,1,348.43,2347.5456749681853,ayer,OK,1
+554,MORENO,guerra,,bcrespo@example.com,ESPAÑA,Cuenca,Electrónica,###,2,1334.3,1693.9341065900876,2024-07-30,###,TRUE
+391,Elvira,anguita,treinta,ibeltran@example.org,FRANCIA,Tarragona,Ropa,demasiado,4,466.73,3102.6334801774788,pronto,,TRUE
+0579,M4ria,Cerdá,45 años,qrojas@example.net,ESPAÑA,???,Alimentos,uso,3,490.2,767.3452118859706,2023/03/05,###,no
+198,ADORACIÓN,ALBA,,maximilianopons@example.org,FRANCIA,MURCIA,???,ENFERMEDAD,17,400.46,2272.816024249058,27/05/2024,,1
+,susana,arana,45 años,oliveraitor@example.org,,La Rioja,Hogar,porque,3,1418.06,2067.8371898538076,11/01/2025,Entregado,sí
+,,Villena,-5,nvalderrama@example.org,Portug4l,Cuenca,???,,14,1189.83,2130.6909858430704,2024-10-14,Pendiente,True
+503,Tecla,Cervera,45 años,umata@example.net,FRANCIA,Segovia,???,recuerdo,8,1219.87$,1420.15392778933,06/03/23,OK,no
+,Ju4n,Hurtado,999,gbernat@example.net,,,Juguetes,###,10,324.2,NaN,27/11/24,,True
+0145,M4ria,merino,45 años,lupeamigoexample.net,???,???,Alimentos,ACTIVIDADES,19,480.42,2961.8968492802287,2023/07/12,###,sí
+665,PASTORA,lópez,46,uoller@example.com,FRANCIA,CÁCERES,Juguetes,,13,1202.95,1273.48948376215,19/02/23,,sí
+,emelina,roma,76,olivia46@example.org,espana,Castellón,Juguetes,###,4,205.31,2493.7751915185254,pronto,Cancelado,sí
+0143,darío,Iglesias,999,zsecoexample.org,ESPAÑA,???,Juguetes,###,###,577.61,3988.017729996235,31/03/23,Entregado,1
+,LOLA,VÉLEZ,,pelaezdominga@example.org,ESPAÑA,BARCELONA,Ropa,junto,7,464.26,2364.6594362970914,11/04/25,Pendiente,sí
+925,anastasia,donoso,999,,Portug4l,CÁDIZ,???,###,10,99.08,2427.311761809531,09/03/25,###,0
+422,,Paz,45 años,eladiobolanos@example.com,,Alicante,Juguetes,comercio,1,1072.67,1228.688972675558,16/11/24,OK,True
+800,Cleto,SOBRINO,34,miriam32@example.net,España,,Hogar,TRES,18,106.58,4291.0223801468455,2024/12/09,###,True
+,zaida,EXPOSITO,,cbeltran@example.com,Portug4l,???,Juguetes,fecha,16,160.96,1536.428935699886,2025/05/20,OK,True
+296,Josep,Cobos,,bcarbo@example.org,FRANCIA,LA RIOJA,Juguetes,,dos,914.19,3908.603945292299,30/04/2024,Entregado,False
+402,Evangelina,vall,-5,carmeloguerrero@example.net,ESPAÑA,BARCELONA,Alimentos,###,2,1463.08,25.39246827384138,04-11-2022,OK,sí
+0089,Ju4n,blázquez,999,dinfante@example.net,FRANCIA,ÁLAVA,Ropa,artículo,17,342.38,,2022-12-21,OK,sí
+693,Ju4n,SABATER,treinta,lucaspedrosa@example.net,???,León,Juguetes,###,17,454.35,265.91998615101875,2023/12/15,Entregado,sí
+,An4,grau,treinta,pisoraya@example.org,ESPAÑA,???,???,###,2,524.22,2870.991163465546,01-07-2025,OK,1
+0132,José,Arenas,77,daniel04example.com,???,???,Hogar,,17,1151.83,3206.2810686786356,27/11/2023,Cancelado,False
+,Ileana,SECO,999,galanconsuelo@example.org,ESPAÑA,,???,COMUNICACIÓN,18,757.08,3000€,2023/03/18,###,0
+0078,Sofía,nieto,45 años,ribadafne@example.net,,GRANADA,???,APENAS,2,1247.93,818.2151281839394,17/05/2025,Cancelado,
+851,Teresita,juliá,999,teresa47@example.com,España,ZAMORA,,siquiera,###,193.45$,2537.3466038834863,2024/04/19,Entregado,False
+5,,Castelló,49,alexandra67@example.com,???,Madrid,???,manera,6,1189.16,NaN,10-08-2025,###,TRUE
+0725,Guillermo,RAMOS,999,wangel@example.net,espana,La Rioja,,nos,19,36.94,793.2012762036588,16/02/2023,Pendiente,no
+0798,EULALIA,,45 años,catalarebeca@example.org,,,Juguetes,###,20,384.37€,1675.4759069743327,07/11/2024,###,1
+,Salud,MENDOZA,999,felipemorales@example.org,???,,Electrónica,,4,83.52,2386.5685409552693,07/05/25,Pendiente,1
+873,M4ria,VILLALOBOS,treinta,luis51@example.com,España,???,???,,12,1166.49,3000€,2023/08/08,Entregado,TRUE
+918,Ju4n,Lumbreras,,,Portug4l,???,Electrónica,ORDEN,2,13.05,2700.8144292975676,05-10-2025,Pendiente,False
+0513,Tecla,Requena,45 años,amiro@example.org,,???,Hogar,unas,17,1198.32,2606.476629753983,05/05/2023,###,TRUE
+588,Emma,Sevilla,treinta,,espana,???,???,político,,1300.19,2080.2330878229513,30/09/2024,Pendiente,
+,anna,Espejo,45 años,abilio64@example.org,ESPAÑA,LAS PALMAS,Hogar,pasado,20,507.88,1843.8845882153305,2025/08/08,,True
+334,Feliciana,morell,treinta,ruperta71@example.com,???,???,Electrónica,cuenta,6,585.81,4772.617950989164,2023/06/19,,1
+,adalberto,aragonés,-5,mariaugarte@example.net,FRANCIA,???,Hogar,FUERA,1,568.03,1284.7271593652297,mañana,OK,TRUE
+,eugenio,PONCE,33,nbelda@example.com,espana,ÁVILA,Electrónica,ÚNICO,10,698.92,3238.14103550629,mañana,Cancelado,sí
+0911,Susanita,Roman,treinta,moranarsenio@example.net,espana,,Hogar,GRANDE,dos,1329.3,3000€,pronto,###,sí
+777,Isabel,AZNAR,,babrilexample.net,FRANCIA,CÁDIZ,,creo,10,1277.43,2936.3031883061803,01-02-2023,Pendiente,0
+0785,LINA,,-5,bbayo@example.net,Portug4l,Baleares,Hogar,REPÚBLICA,2,401.64,4699.237165102456,03/08/24,###,
+329,M4ria,ANGUITA,45 años,rozasleonardo@example.com,España,PALENCIA,Alimentos,PROYECTOS,11,1317.46,2656.814766454093,2022-12-10,Cancelado,True
+321,RAFAELA,ANDREU,,casemiro08@example.net,FRANCIA,,,pregunta,14,714.91,3923.5235245935,12-05-2024,OK,FALSE
+0013,SABINA,Rovira,38,duiliomosquera@example.net,España,???,Hogar,una,,761.3,353.2686571594961,2023/11/07,Pendiente,0
+898,BERNABÉ,REIG,79,maxima10@example.net,FRANCIA,???,???,esto,20,331.51EUR,953.8713268509564,13-03-2023,,no
+0172,Tiburcio,CUERVO,,doroteagarriga@example.com,???,???,,COMUNIDAD,2,1472.45,NaN,31-03-2024,Pendiente,1
